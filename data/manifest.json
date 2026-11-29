@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "routes": [
   {
    "id": "TSLA",
@@ -32,14 +32,14 @@
   {
    "id": "BTC-USD",
    "file": "BTC-USD.json",
-   "updated": "2026-11-28.b8240c",
+   "updated": "2026-11-29.745c4d",
    "name": "Bitcoin",
    "subtitle": "BTC in USD"
   },
   {
    "id": "ETH-USD",
    "file": "ETH-USD.json",
-   "updated": "2026-11-28.6a32eb",
+   "updated": "2026-11-29.395cb4",
    "name": "Ethereum",
    "subtitle": "ETH in USD"
   },
@@ -81,7 +81,7 @@
   {
    "id": "DOGE-USD",
    "file": "DOGE-USD.json",
-   "updated": "2026-11-28.c5329f",
+   "updated": "2026-11-29.901428",
    "name": "Dogecoin",
    "subtitle": "DOGE in USD"
   },
@@ -4204,7 +4204,7 @@
   {
    "id": "BANX",
    "file": "BANX.json",
-   "updated": "2026-11-27.6afb8a",
+   "updated": "2026-11-27.e7aaf1",
    "name": "ArrowMark Financial Corp.",
    "subtitle": "Nasdaq"
   },
@@ -4820,7 +4820,7 @@
   {
    "id": "BFRG",
    "file": "BFRG.json",
-   "updated": "2026-11-27.25064b",
+   "updated": "2026-11-18.0c4a8d",
    "name": "Bullfrog AI Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -4974,7 +4974,7 @@
   {
    "id": "BH-A",
    "file": "BH-A.json",
-   "updated": "2026-11-25.0e0a79",
+   "updated": "2026-11-27.ca06ff",
    "name": "Biglari Holdings Inc.",
    "subtitle": "NYSE"
   },
@@ -7347,7 +7347,7 @@
   {
    "id": "CCZ",
    "file": "CCZ.json",
-   "updated": "2026-11-27.1e126f",
+   "updated": "2026-11-27.432797",
    "name": "Comcast Holdings ZONES",
    "subtitle": "NYSE"
   },
@@ -7795,7 +7795,7 @@
   {
    "id": "CHAI",
    "file": "CHAI.json",
-   "updated": "2026-11-27.80e2f2",
+   "updated": "2026-11-18.6ec5b0",
    "name": "Core AI Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -12471,7 +12471,7 @@
   {
    "id": "ENJ",
    "file": "ENJ.json",
-   "updated": "2026-11-27.d45dac",
+   "updated": "2026-11-27.5aec56",
    "name": "Entergy New Orleans, LLC First Mortgage Bonds, 5.0% Series due December 1, 2052",
    "subtitle": "NYSE"
   },
@@ -15089,7 +15089,7 @@
   {
    "id": "FUND",
    "file": "FUND.json",
-   "updated": "2026-11-27.c67293",
+   "updated": "2026-11-27.0a13ca",
    "name": "Sprott Focus Trust, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -15376,7 +15376,7 @@
   {
    "id": "GCDT",
    "file": "GCDT.json",
-   "updated": "2026-11-25.4c84cd",
+   "updated": "2026-11-27.bc7dd3",
    "name": "Green Circle Decarbonize Technology Limited",
    "subtitle": "NYSE American"
   },
@@ -15467,7 +15467,7 @@
   {
    "id": "GDHG",
    "file": "GDHG.json",
-   "updated": "2026-11-27.385d32",
+   "updated": "2026-11-18.3487c5",
    "name": "Golden Heaven Group Holdings Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -15754,7 +15754,7 @@
   {
    "id": "GGZ",
    "file": "GGZ.json",
-   "updated": "2026-11-27.7b2782",
+   "updated": "2026-11-27.b53596",
    "name": "Gabelli Global Small and Mid Cap Value Trust (The) Common Shares of Beneficial I",
    "subtitle": "NYSE"
   },
@@ -16111,7 +16111,7 @@
   {
    "id": "GLV",
    "file": "GLV.json",
-   "updated": "2026-11-27.9d503f",
+   "updated": "2026-11-27.709213",
    "name": "Clough Global Dividend and Income Fund Common Shares of beneficial interest",
    "subtitle": "NYSE American"
   },
@@ -19240,7 +19240,7 @@
   {
    "id": "INM",
    "file": "INM.json",
-   "updated": "2026-11-27.acbbbf",
+   "updated": "2026-11-04.70355c",
    "name": "InMed Pharmaceuticals Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20255,7 +20255,7 @@
   {
    "id": "JHS",
    "file": "JHS.json",
-   "updated": "2026-11-27.04174b",
+   "updated": "2026-11-27.2bf237",
    "name": "John Hancock Income Securities Trust",
    "subtitle": "NYSE"
   },
@@ -20318,7 +20318,7 @@
   {
    "id": "JLS",
    "file": "JLS.json",
-   "updated": "2026-11-27.58aba9",
+   "updated": "2026-11-27.b11f42",
    "name": "Nuveen Mortgage and Income Fund",
    "subtitle": "NYSE"
   },
@@ -20521,7 +20521,7 @@
   {
    "id": "JZ",
    "file": "JZ.json",
-   "updated": "2026-11-27.9c4b74",
+   "updated": "2026-11-18.9f1859",
    "name": "Jianzhi Education Technology Group Company Limited",
    "subtitle": "Nasdaq"
   },
@@ -21424,7 +21424,7 @@
   {
    "id": "LAB",
    "file": "LAB.json",
-   "updated": "2026-11-27.284c54",
+   "updated": "2026-11-18.a43eef",
    "name": "Standard BioTools Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21662,7 +21662,7 @@
   {
    "id": "LCU",
    "file": "LCU.json",
-   "updated": "2026-11-27.4df165",
+   "updated": "2026-11-27.dd232e",
    "name": "Lion Copper Corp.",
    "subtitle": "Nasdaq"
   },
@@ -23664,7 +23664,7 @@
   {
    "id": "MGF",
    "file": "MGF.json",
-   "updated": "2026-11-27.3edb41",
+   "updated": "2026-11-27.264b73",
    "name": "Aberdeen Government Markets Income Fund Common Shares of Beneficial Interest",
    "subtitle": "NYSE"
   },
@@ -24826,7 +24826,7 @@
   {
    "id": "MTEN",
    "file": "MTEN.json",
-   "updated": "2026-11-27.5f4137",
+   "updated": "2026-11-18.73603a",
    "name": "Mingteng International Corporation Inc.",
    "subtitle": "Nasdaq"
   },
@@ -26604,7 +26604,7 @@
   {
    "id": "NTCL",
    "file": "NTCL.json",
-   "updated": "2026-11-27.2870dc",
+   "updated": "2026-11-19.7b6917",
    "name": "NETCLASS TECHNOLOGY INC",
    "subtitle": "Nasdaq"
   },
@@ -28690,7 +28690,7 @@
   {
    "id": "PBK",
    "file": "PBK.json",
-   "updated": "2026-11-27.3625d3",
+   "updated": "2026-11-18.aefa05",
    "name": "PowerBank Corporation",
    "subtitle": "Nasdaq"
   },
@@ -31280,7 +31280,7 @@
   {
    "id": "RDIB",
    "file": "RDIB.json",
-   "updated": "2026-11-25.94092a",
+   "updated": "2026-11-27.dae869",
    "name": "Reading International Inc",
    "subtitle": "Nasdaq"
   },
@@ -33037,7 +33037,7 @@
   {
    "id": "SCNI",
    "file": "SCNI.json",
-   "updated": "2026-11-27.0b21e1",
+   "updated": "2026-11-18.3b0542",
    "name": "Scinai Immunotherapeutics Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -34570,7 +34570,7 @@
   {
    "id": "SOS",
    "file": "SOS.json",
-   "updated": "2026-11-27.c51ac0",
+   "updated": "2026-11-18.b58a62",
    "name": "SOS Limited",
    "subtitle": "NYSE"
   },
@@ -38399,7 +38399,7 @@
   {
    "id": "UTZ",
    "file": "UTZ.json",
-   "updated": "2026-11-19.de7190",
+   "updated": "2026-11-19.639dd7",
    "name": "Utz Brands Inc",
    "subtitle": "NYSE"
   },
@@ -38539,7 +38539,7 @@
   {
    "id": "VBIO",
    "file": "VBIO.json",
-   "updated": "2026-11-27.8edde8",
+   "updated": "2026-11-18.c5844e",
    "name": "Valion Bio, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -40072,7 +40072,7 @@
   {
    "id": "WLYB",
    "file": "WLYB.json",
-   "updated": "2026-11-25.2a1a1c",
+   "updated": "2026-11-27.124232",
    "name": "John Wiley & Sons, Inc.",
    "subtitle": "NYSE"
   },
