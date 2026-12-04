@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "routes": [
   {
    "id": "TSLA",
@@ -32,14 +32,14 @@
   {
    "id": "BTC-USD",
    "file": "BTC-USD.json",
-   "updated": "2026-12-03.b29ccc",
+   "updated": "2026-12-04.b8239d",
    "name": "Bitcoin",
    "subtitle": "BTC in USD"
   },
   {
    "id": "ETH-USD",
    "file": "ETH-USD.json",
-   "updated": "2026-12-03.a17220",
+   "updated": "2026-12-04.cf355b",
    "name": "Ethereum",
    "subtitle": "ETH in USD"
   },
@@ -81,7 +81,7 @@
   {
    "id": "DOGE-USD",
    "file": "DOGE-USD.json",
-   "updated": "2026-12-03.ea8c47",
+   "updated": "2026-12-04.7e64a8",
    "name": "Dogecoin",
    "subtitle": "DOGE in USD"
   },
@@ -186,21 +186,21 @@
   {
    "id": "AAC",
    "file": "AAC.json",
-   "updated": "2026-12-03.550a05",
+   "updated": "2026-12-03.d8459e",
    "name": "Ares Acquisition Corporation III",
    "subtitle": "NYSE"
   },
   {
    "id": "AACG",
    "file": "AACG.json",
-   "updated": "2026-12-03.5a3a5e",
+   "updated": "2026-12-03.2310b5",
    "name": "ATA Creativity Global",
    "subtitle": "Nasdaq"
   },
   {
    "id": "AACI",
    "file": "AACI.json",
-   "updated": "2026-12-02.a0798d",
+   "updated": "2026-12-03.a266f7",
    "name": "Armada Acquisition Corp. III",
    "subtitle": "Nasdaq"
   },
@@ -214,7 +214,7 @@
   {
    "id": "AACP",
    "file": "AACP.json",
-   "updated": "2026-12-03.970bfa",
+   "updated": "2026-12-03.6b2c6a",
    "name": "Apogee Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -298,7 +298,7 @@
   {
    "id": "ABAT",
    "file": "ABAT.json",
-   "updated": "2026-12-03.318cb7",
+   "updated": "2026-12-03.46595c",
    "name": "American Battery Technology Company",
    "subtitle": "Nasdaq"
   },
@@ -368,14 +368,14 @@
   {
    "id": "ABOS",
    "file": "ABOS.json",
-   "updated": "2026-12-03.62eac6",
+   "updated": "2026-12-03.d30d74",
    "name": "Acumen Pharmaceuticals, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "ABR",
    "file": "ABR.json",
-   "updated": "2026-12-03.2df52a",
+   "updated": "2026-12-03.979b65",
    "name": "Arbor Realty Trust",
    "subtitle": "NYSE"
   },
@@ -697,7 +697,7 @@
   {
    "id": "ACTU",
    "file": "ACTU.json",
-   "updated": "2026-12-03.4f3ef4",
+   "updated": "2026-12-03.97171f",
    "name": "Actuate Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -760,7 +760,7 @@
   {
    "id": "ADBT",
    "file": "ADBT.json",
-   "updated": "2026-12-03.7de5e4",
+   "updated": "2026-12-03.51b99d",
    "name": "Advasa Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1026,7 +1026,7 @@
   {
    "id": "AEON",
    "file": "AEON.json",
-   "updated": "2026-12-03.e3811b",
+   "updated": "2026-12-03.29d60f",
    "name": "AEON Biopharma, Inc.",
    "subtitle": "NYSE American"
   },
@@ -1124,7 +1124,7 @@
   {
    "id": "AFJK",
    "file": "AFJK.json",
-   "updated": "2026-12-03.32a6cb",
+   "updated": "2026-12-03.400108",
    "name": "Aimei Health Technology Co., Ltd",
    "subtitle": "Nasdaq"
   },
@@ -1208,7 +1208,7 @@
   {
    "id": "AGIG",
    "file": "AGIG.json",
-   "updated": "2026-12-03.17eac5",
+   "updated": "2026-12-03.b37855",
    "name": "Abundia Global Impact Group Inc.",
    "subtitle": "NYSE American"
   },
@@ -1257,7 +1257,7 @@
   {
    "id": "AGNC",
    "file": "AGNC.json",
-   "updated": "2026-12-03.3c0be0",
+   "updated": "2026-12-03.5a6d5a",
    "name": "AGNC Investment Corp.",
    "subtitle": "Nasdaq"
   },
@@ -1292,7 +1292,7 @@
   {
    "id": "AGRZ",
    "file": "AGRZ.json",
-   "updated": "2026-12-03.158f9d",
+   "updated": "2026-12-03.60e6d5",
    "name": "Agroz Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1327,7 +1327,7 @@
   {
    "id": "AHMA",
    "file": "AHMA.json",
-   "updated": "2026-12-03.cc2c6a",
+   "updated": "2026-12-03.14c5ee",
    "name": "Ambitions Enterprise Management Co. L.L.C",
    "subtitle": "Nasdaq"
   },
@@ -1362,14 +1362,14 @@
   {
    "id": "AIAI",
    "file": "AIAI.json",
-   "updated": "2026-12-03.9c3b20",
+   "updated": "2026-12-03.69f550",
    "name": "AIAI Holdings Corporation",
    "subtitle": "Nasdaq"
   },
   {
    "id": "AIB",
    "file": "AIB.json",
-   "updated": "2026-12-03.fabc47",
+   "updated": "2026-12-03.e5a4bb",
    "name": "AIB Data Centers Inc.",
    "subtitle": "NYSE American"
   },
@@ -1397,7 +1397,7 @@
   {
    "id": "AIFC",
    "file": "AIFC.json",
-   "updated": "2026-12-03.c54d15",
+   "updated": "2026-12-03.4fe880",
    "name": "AI Financial Corporation",
    "subtitle": "Nasdaq"
   },
@@ -1453,14 +1453,14 @@
   {
    "id": "AIM",
    "file": "AIM.json",
-   "updated": "2026-12-03.cbb65f",
+   "updated": "2026-12-03.93ec84",
    "name": "AIM ImmunoTech Inc.",
    "subtitle": "NYSE American"
   },
   {
    "id": "AIMD",
    "file": "AIMD.json",
-   "updated": "2026-12-03.7ad05e",
+   "updated": "2026-12-03.feeaf5",
    "name": "Ainos, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1516,7 +1516,7 @@
   {
    "id": "AIRE",
    "file": "AIRE.json",
-   "updated": "2026-12-03.a8c7cd",
+   "updated": "2026-12-03.51e343",
    "name": "reAlpha Tech Corp.",
    "subtitle": "Nasdaq"
   },
@@ -1628,7 +1628,7 @@
   {
    "id": "AKBA",
    "file": "AKBA.json",
-   "updated": "2026-12-03.8fc520",
+   "updated": "2026-12-03.5c384d",
    "name": "Akebia Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1677,7 +1677,7 @@
   {
    "id": "ALAR",
    "file": "ALAR.json",
-   "updated": "2026-12-03.f0430d",
+   "updated": "2026-12-03.404c55",
    "name": "Alarum Technologies Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -1712,7 +1712,7 @@
   {
    "id": "ALDX",
    "file": "ALDX.json",
-   "updated": "2026-12-03.e49df8",
+   "updated": "2026-12-03.a06299",
    "name": "Aldeyra Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1726,7 +1726,7 @@
   {
    "id": "ALF",
    "file": "ALF.json",
-   "updated": "2026-12-02.355d8c",
+   "updated": "2026-12-03.dc9368",
    "name": "Centurion Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -1782,7 +1782,7 @@
   {
    "id": "ALIS",
    "file": "ALIS.json",
-   "updated": "2026-12-02.e002d0",
+   "updated": "2026-12-03.477460",
    "name": "Calisa Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -1831,14 +1831,14 @@
   {
    "id": "ALLO",
    "file": "ALLO.json",
-   "updated": "2026-12-03.558387",
+   "updated": "2026-12-03.d8d0ed",
    "name": "Allogene Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "ALLR",
    "file": "ALLR.json",
-   "updated": "2026-12-03.250eec",
+   "updated": "2026-12-03.43b7d1",
    "name": "Allarity Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1901,7 +1901,7 @@
   {
    "id": "ALOV",
    "file": "ALOV.json",
-   "updated": "2026-12-02.7f238d",
+   "updated": "2026-12-03.28512e",
    "name": "Aldabra 4 Liquidity Opportunity Vehicle, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -1922,7 +1922,7 @@
   {
    "id": "ALPS",
    "file": "ALPS.json",
-   "updated": "2026-12-03.634f47",
+   "updated": "2026-12-03.2e6eae",
    "name": "ALPS Group Inc",
    "subtitle": "Nasdaq"
   },
@@ -1985,7 +1985,7 @@
   {
    "id": "ALUB",
    "file": "ALUB.json",
-   "updated": "2026-12-02.5cd3c0",
+   "updated": "2026-12-03.c65bc9",
    "name": "Alussa Energy Acquisition Corp. II",
    "subtitle": "NYSE"
   },
@@ -2034,7 +2034,7 @@
   {
    "id": "AMAC",
    "file": "AMAC.json",
-   "updated": "2026-12-02.a7908e",
+   "updated": "2026-12-03.2c6c89",
    "name": "AMR Resources Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -2181,7 +2181,7 @@
   {
    "id": "AMOD",
    "file": "AMOD.json",
-   "updated": "2026-12-03.3dcf59",
+   "updated": "2026-12-03.f3439d",
    "name": "Alpha Modus Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -2293,7 +2293,7 @@
   {
    "id": "AMSS",
    "file": "AMSS.json",
-   "updated": "2026-12-03.237f79",
+   "updated": "2026-12-03.5794f3",
    "name": "AMASS Brands Inc.",
    "subtitle": "Nasdaq"
   },
@@ -2335,14 +2335,14 @@
   {
    "id": "AMTX",
    "file": "AMTX.json",
-   "updated": "2026-12-03.8a474a",
+   "updated": "2026-12-03.9de816",
    "name": "Aemetis, Inc",
    "subtitle": "Nasdaq"
   },
   {
    "id": "AMUB",
    "file": "AMUB.json",
-   "updated": "2026-12-03.5eb288",
+   "updated": "2026-12-03.403a54",
    "name": "ETRACS Alerian MLP Index ETN Series B due July 18, 2042",
    "subtitle": "NYSE Arca"
   },
@@ -2636,14 +2636,14 @@
   {
    "id": "APLM",
    "file": "APLM.json",
-   "updated": "2026-12-02.4669ce",
+   "updated": "2026-12-03.e95d6e",
    "name": "Apollomics Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "APMC",
    "file": "APMC.json",
-   "updated": "2026-12-02.afbcb1",
+   "updated": "2026-12-03.8c8c6c",
    "name": "AmperCap Acquisition Company",
    "subtitle": "Nasdaq"
   },
@@ -2699,7 +2699,7 @@
   {
    "id": "APRE",
    "file": "APRE.json",
-   "updated": "2026-12-03.dd9db7",
+   "updated": "2026-12-03.9f54f4",
    "name": "Aprea Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -2720,7 +2720,7 @@
   {
    "id": "APUR",
    "file": "APUR.json",
-   "updated": "2026-12-02.d93f78",
+   "updated": "2026-12-03.c8b261",
    "name": "Aperture AC",
    "subtitle": "Nasdaq"
   },
@@ -2811,14 +2811,14 @@
   {
    "id": "ARBB",
    "file": "ARBB.json",
-   "updated": "2026-12-03.e5f8ae",
+   "updated": "2026-12-03.19ca22",
    "name": "ARB IOT Group Limited",
    "subtitle": "Nasdaq"
   },
   {
    "id": "ARBE",
    "file": "ARBE.json",
-   "updated": "2026-12-03.a99951",
+   "updated": "2026-12-03.012d23",
    "name": "Arbe Robotics Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -2853,7 +2853,7 @@
   {
    "id": "ARCL",
    "file": "ARCL.json",
-   "updated": "2026-12-02.5304d2",
+   "updated": "2026-12-03.1dde44",
    "name": "ARC Group Acquisition I Corp",
    "subtitle": "Nasdaq"
   },
@@ -3308,7 +3308,7 @@
   {
    "id": "ASTI",
    "file": "ASTI.json",
-   "updated": "2026-12-03.0cdfe1",
+   "updated": "2026-12-03.9850cc",
    "name": "Ascent Solar Technologies, Inc",
    "subtitle": "Nasdaq"
   },
@@ -3357,7 +3357,7 @@
   {
    "id": "ATCH",
    "file": "ATCH.json",
-   "updated": "2026-12-03.81b352",
+   "updated": "2026-12-03.d9542c",
    "name": "AtlasClear Holdings, Inc.",
    "subtitle": "NYSE American"
   },
@@ -3399,7 +3399,7 @@
   {
    "id": "ATGL",
    "file": "ATGL.json",
-   "updated": "2026-12-02.29ff91",
+   "updated": "2026-12-03.49bfbc",
    "name": "Alpha Technology Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -3448,7 +3448,7 @@
   {
    "id": "ATLQ",
    "file": "ATLQ.json",
-   "updated": "2026-12-03.12dfd6",
+   "updated": "2026-12-03.36df5e",
    "name": "JAB Acquisition Corp I",
    "subtitle": "Nasdaq"
   },
@@ -3623,7 +3623,7 @@
   {
    "id": "AUID",
    "file": "AUID.json",
-   "updated": "2026-12-03.6da6b7",
+   "updated": "2026-12-03.56f980",
    "name": "authID Inc.",
    "subtitle": "Nasdaq"
   },
@@ -3707,7 +3707,7 @@
   {
    "id": "AVAT",
    "file": "AVAT.json",
-   "updated": "2026-12-03.e87b0d",
+   "updated": "2026-12-03.9a506f",
    "name": "Avalanche Treasury Corporation",
    "subtitle": "Nasdaq"
   },
@@ -3742,7 +3742,7 @@
   {
    "id": "AVD",
    "file": "AVD.json",
-   "updated": "2026-12-03.fcd8bd",
+   "updated": "2026-12-03.01aefe",
    "name": "American Vanguard Corporation Common Stock ($0.10 Par Value)",
    "subtitle": "NYSE"
   },
@@ -3847,7 +3847,7 @@
   {
    "id": "AVXL",
    "file": "AVXL.json",
-   "updated": "2026-12-03.1fc1cc",
+   "updated": "2026-12-03.423497",
    "name": "Anavex Life Sciences Corp.",
    "subtitle": "Nasdaq"
   },
@@ -3896,7 +3896,7 @@
   {
    "id": "AWRE",
    "file": "AWRE.json",
-   "updated": "2026-12-03.d4969f",
+   "updated": "2026-12-03.68ab1c",
    "name": "Aware, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -3917,7 +3917,7 @@
   {
    "id": "AXG",
    "file": "AXG.json",
-   "updated": "2026-12-03.0b99f6",
+   "updated": "2026-12-03.b3d7cc",
    "name": "Solowin Holdings",
    "subtitle": "Nasdaq"
   },
@@ -3945,7 +3945,7 @@
   {
    "id": "AXNX",
    "file": "AXNX.json",
-   "updated": "2026-12-03.df05e3",
+   "updated": "2026-12-03.073667",
    "name": "Axonex AI Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -4029,14 +4029,14 @@
   {
    "id": "AZI",
    "file": "AZI.json",
-   "updated": "2026-12-03.1e34c9",
+   "updated": "2026-12-03.40fc5a",
    "name": "Autozi Internet Technology (Global) Ltd.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "AZIO",
    "file": "AZIO.json",
-   "updated": "2026-12-03.46d74c",
+   "updated": "2026-12-03.afa977",
    "name": "Azio AI Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -4064,7 +4064,7 @@
   {
    "id": "AZTR",
    "file": "AZTR.json",
-   "updated": "2026-12-03.092e77",
+   "updated": "2026-12-03.750453",
    "name": "Azitra Inc",
    "subtitle": "NYSE American"
   },
@@ -4120,7 +4120,7 @@
   {
    "id": "BAER",
    "file": "BAER.json",
-   "updated": "2026-12-03.467d47",
+   "updated": "2026-12-03.10bad2",
    "name": "Bridger Aerospace Group Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -4141,7 +4141,7 @@
   {
    "id": "BAK",
    "file": "BAK.json",
-   "updated": "2026-12-03.bb6c66",
+   "updated": "2026-12-03.23a6ca",
    "name": "Braskem SA ADR",
    "subtitle": "NYSE"
   },
@@ -4337,7 +4337,7 @@
   {
    "id": "BBLG",
    "file": "BBLG.json",
-   "updated": "2026-12-03.8a6fec",
+   "updated": "2026-12-03.aaa6e8",
    "name": "Bone Biologics Corp",
    "subtitle": "Nasdaq"
   },
@@ -4463,7 +4463,7 @@
   {
    "id": "BCDA",
    "file": "BCDA.json",
-   "updated": "2026-12-03.29c318",
+   "updated": "2026-12-03.a864ea",
    "name": "BioCardia, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -4491,14 +4491,14 @@
   {
    "id": "BCHT",
    "file": "BCHT.json",
-   "updated": "2026-12-03.99f273",
+   "updated": "2026-12-03.45d5c0",
    "name": "Birchtech Corp.",
    "subtitle": "NYSE American"
   },
   {
    "id": "BCIC",
    "file": "BCIC.json",
-   "updated": "2026-12-03.1495d2",
+   "updated": "2026-12-03.9bb2ed",
    "name": "BCP Investment Corporation",
    "subtitle": "Nasdaq"
   },
@@ -4596,7 +4596,7 @@
   {
    "id": "BDCI",
    "file": "BDCI.json",
-   "updated": "2026-12-02.b3411f",
+   "updated": "2026-12-03.b4d28e",
    "name": "BTC Development Corp.",
    "subtitle": "Nasdaq"
   },
@@ -4701,7 +4701,7 @@
   {
    "id": "BEEM",
    "file": "BEEM.json",
-   "updated": "2026-12-03.24dc8e",
+   "updated": "2026-12-03.db32af",
    "name": "Beam Global",
    "subtitle": "Nasdaq"
   },
@@ -4743,7 +4743,7 @@
   {
    "id": "BENF",
    "file": "BENF.json",
-   "updated": "2026-12-03.e04a5a",
+   "updated": "2026-12-03.e4000c",
    "name": "Beneficient",
    "subtitle": "Nasdaq"
   },
@@ -4827,7 +4827,7 @@
   {
    "id": "BFRI",
    "file": "BFRI.json",
-   "updated": "2026-12-03.11cd90",
+   "updated": "2026-12-03.223725",
    "name": "Biofrontera Inc.",
    "subtitle": "Nasdaq"
   },
@@ -4890,7 +4890,7 @@
   {
    "id": "BGL",
    "file": "BGL.json",
-   "updated": "2026-12-03.24b355",
+   "updated": "2026-12-03.e5a417",
    "name": "Blue Gold Limited",
    "subtitle": "Nasdaq"
   },
@@ -4904,14 +4904,14 @@
   {
    "id": "BGM",
    "file": "BGM.json",
-   "updated": "2026-12-02.756c14",
+   "updated": "2026-12-03.859baa",
    "name": "BGM Group Ltd.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BGMS",
    "file": "BGMS.json",
-   "updated": "2026-12-03.8bd12b",
+   "updated": "2026-12-03.d91380",
    "name": "Bio Green Med Solution, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -4981,7 +4981,7 @@
   {
    "id": "BHAV",
    "file": "BHAV.json",
-   "updated": "2026-12-02.7e136c",
+   "updated": "2026-12-03.69960f",
    "name": "BHAV Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -5128,7 +5128,7 @@
   {
    "id": "BIO-B",
    "file": "BIO-B.json",
-   "updated": "2026-12-02.6f8bd2",
+   "updated": "2026-12-03.50773d",
    "name": "Bio-Rad Laboratories, Inc.",
    "subtitle": "NYSE"
   },
@@ -5142,14 +5142,14 @@
   {
    "id": "BIOT",
    "file": "BIOT.json",
-   "updated": "2026-12-03.41f5d7",
+   "updated": "2026-12-03.97f11a",
    "name": "Instinct Bio Technical Company Holdings Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BIOX",
    "file": "BIOX.json",
-   "updated": "2026-12-03.795997",
+   "updated": "2026-12-03.e68c05",
    "name": "Bioceres Crop Solutions Corp.",
    "subtitle": "Nasdaq"
   },
@@ -5184,14 +5184,14 @@
   {
    "id": "BIVI",
    "file": "BIVI.json",
-   "updated": "2026-12-03.59843d",
+   "updated": "2026-12-03.96dfe7",
    "name": "BioVie Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BIXI",
    "file": "BIXI.json",
-   "updated": "2026-12-02.efebe4",
+   "updated": "2026-12-03.99e1fe",
    "name": "Bitcoin Infrastructure Acquisition Corp Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -5247,7 +5247,7 @@
   {
    "id": "BKHA",
    "file": "BKHA.json",
-   "updated": "2026-12-02.6d1da4",
+   "updated": "2026-12-03.7ce3d0",
    "name": "Black Hawk Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -5352,7 +5352,7 @@
   {
    "id": "BLIN",
    "file": "BLIN.json",
-   "updated": "2026-12-03.7d0a32",
+   "updated": "2026-12-03.c913d5",
    "name": "Bridgeline Digital, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -5394,21 +5394,21 @@
   {
    "id": "BLND",
    "file": "BLND.json",
-   "updated": "2026-12-03.b134ca",
+   "updated": "2026-12-03.934c63",
    "name": "Blend Labs, Inc.",
    "subtitle": "NYSE"
   },
   {
    "id": "BLNE",
    "file": "BLNE.json",
-   "updated": "2026-12-03.1c149b",
+   "updated": "2026-12-03.750063",
    "name": "Beeline Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BLNK",
    "file": "BLNK.json",
-   "updated": "2026-12-03.2b2eb4",
+   "updated": "2026-12-03.a6370e",
    "name": "Blink Charging Co.",
    "subtitle": "Nasdaq"
   },
@@ -5422,7 +5422,7 @@
   {
    "id": "BLRX",
    "file": "BLRX.json",
-   "updated": "2026-12-03.95bbc8",
+   "updated": "2026-12-03.e6433c",
    "name": "BioLineRx Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -5548,7 +5548,7 @@
   {
    "id": "BMMX",
    "file": "BMMX.json",
-   "updated": "2026-12-03.2ba105",
+   "updated": "2026-12-03.05fd25",
    "name": "Black Mammoth Metals Corporation",
    "subtitle": "Nasdaq"
   },
@@ -5646,7 +5646,7 @@
   {
    "id": "BNKK",
    "file": "BNKK.json",
-   "updated": "2026-12-03.b09632",
+   "updated": "2026-12-03.f72739",
    "name": "Bonk, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -5772,7 +5772,7 @@
   {
    "id": "BOOM",
    "file": "BOOM.json",
-   "updated": "2026-12-03.eb4e62",
+   "updated": "2026-12-03.ce5874",
    "name": "DMC Global Inc.",
    "subtitle": "Nasdaq"
   },
@@ -5828,7 +5828,7 @@
   {
    "id": "BOXL",
    "file": "BOXL.json",
-   "updated": "2026-12-03.56785e",
+   "updated": "2026-12-03.c84258",
    "name": "Boxlight Corporation",
    "subtitle": "Nasdaq"
   },
@@ -5870,7 +5870,7 @@
   {
    "id": "BQ",
    "file": "BQ.json",
-   "updated": "2026-12-03.bee179",
+   "updated": "2026-12-03.eef497",
    "name": "Boqii Holding Limited",
    "subtitle": "NYSE American"
   },
@@ -5884,7 +5884,7 @@
   {
    "id": "BRAG",
    "file": "BRAG.json",
-   "updated": "2026-12-03.704ebe",
+   "updated": "2026-12-03.03e692",
    "name": "Bragg Gaming Group Inc.",
    "subtitle": "Nasdaq"
   },
@@ -5898,7 +5898,7 @@
   {
    "id": "BRBI",
    "file": "BRBI.json",
-   "updated": "2026-12-02.3f4a8f",
+   "updated": "2026-12-03.e7b078",
    "name": "BRBI BR Partners S.A.",
    "subtitle": "Nasdaq"
   },
@@ -5947,14 +5947,14 @@
   {
    "id": "BRFH",
    "file": "BRFH.json",
-   "updated": "2026-12-03.07216a",
+   "updated": "2026-12-03.2b8adb",
    "name": "Barfresh Food Group Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BRIA",
    "file": "BRIA.json",
-   "updated": "2026-12-03.b39547",
+   "updated": "2026-12-03.c16cf4",
    "name": "BrilliA Inc",
    "subtitle": "NYSE American"
   },
@@ -6010,7 +6010,7 @@
   {
    "id": "BRN",
    "file": "BRN.json",
-   "updated": "2026-12-03.4771b0",
+   "updated": "2026-12-03.71f475",
    "name": "Barnwell Industries, Inc.",
    "subtitle": "NYSE American"
   },
@@ -6059,7 +6059,7 @@
   {
    "id": "BRTM",
    "file": "BRTM.json",
-   "updated": "2026-12-03.1de810",
+   "updated": "2026-12-03.1dec24",
    "name": "B&R Technology Merger Corp.",
    "subtitle": "Nasdaq"
   },
@@ -6108,7 +6108,7 @@
   {
    "id": "BSAA",
    "file": "BSAA.json",
-   "updated": "2026-12-02.d6a70d",
+   "updated": "2026-12-03.80f654",
    "name": "BEST SPAC I Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -6129,7 +6129,7 @@
   {
    "id": "BSEM",
    "file": "BSEM.json",
-   "updated": "2026-12-03.7a08c5",
+   "updated": "2026-12-03.7dbd5e",
    "name": "BioStem Technologies, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -6213,21 +6213,21 @@
   {
    "id": "BTBT",
    "file": "BTBT.json",
-   "updated": "2026-12-03.afef84",
+   "updated": "2026-12-03.d0b689",
    "name": "Bit Digital, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BTCS",
    "file": "BTCS.json",
-   "updated": "2026-12-03.350227",
+   "updated": "2026-12-03.b64098",
    "name": "BTCS Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "BTCT",
    "file": "BTCT.json",
-   "updated": "2026-12-03.32d63f",
+   "updated": "2026-12-03.c223fc",
    "name": "BTC Digital Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -6276,7 +6276,7 @@
   {
    "id": "BTMD",
    "file": "BTMD.json",
-   "updated": "2026-12-03.70aee3",
+   "updated": "2026-12-03.4dbcba",
    "name": "Biote Corp.",
    "subtitle": "Nasdaq"
   },
@@ -6542,7 +6542,7 @@
   {
    "id": "BXBL",
    "file": "BXBL.json",
-   "updated": "2026-12-03.af090e",
+   "updated": "2026-12-03.f5466b",
    "name": "BOXABL, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -6626,7 +6626,7 @@
   {
    "id": "BYSI",
    "file": "BYSI.json",
-   "updated": "2026-12-03.895280",
+   "updated": "2026-12-03.3d9e24",
    "name": "BeyondSpring, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -6647,7 +6647,7 @@
   {
    "id": "BZFD",
    "file": "BZFD.json",
-   "updated": "2026-12-03.2bd4b0",
+   "updated": "2026-12-03.6b4292",
    "name": "BuzzFeed, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -6773,7 +6773,7 @@
   {
    "id": "CAII",
    "file": "CAII.json",
-   "updated": "2026-12-02.b1e219",
+   "updated": "2026-12-03.523cce",
    "name": "Collective Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -6836,7 +6836,7 @@
   {
    "id": "CAN",
    "file": "CAN.json",
-   "updated": "2026-12-02.e52177",
+   "updated": "2026-12-03.14e50b",
    "name": "Canaan Inc.",
    "subtitle": "Nasdaq"
   },
@@ -6857,7 +6857,7 @@
   {
    "id": "CAPN",
    "file": "CAPN.json",
-   "updated": "2026-12-02.9112a9",
+   "updated": "2026-12-03.feceda",
    "name": "Cayson Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -6948,7 +6948,7 @@
   {
    "id": "CAST",
    "file": "CAST.json",
-   "updated": "2026-12-03.5446ed",
+   "updated": "2026-12-03.d6528c",
    "name": "FreeCast, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -6969,7 +6969,7 @@
   {
    "id": "CATL",
    "file": "CATL.json",
-   "updated": "2026-12-02.03ece5",
+   "updated": "2026-12-03.f0b4ac",
    "name": "Catalyst Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -6983,7 +6983,7 @@
   {
    "id": "CATX",
    "file": "CATX.json",
-   "updated": "2026-12-03.3ba573",
+   "updated": "2026-12-03.0a776d",
    "name": "Perspective Therapeutics, Inc.",
    "subtitle": "NYSE American"
   },
@@ -7193,7 +7193,7 @@
   {
    "id": "CCCT",
    "file": "CCCT.json",
-   "updated": "2026-12-02.76c250",
+   "updated": "2026-12-03.cbe713",
    "name": "Columbus Circle Capital Corp III",
    "subtitle": "Nasdaq"
   },
@@ -7235,7 +7235,7 @@
   {
    "id": "CCHH",
    "file": "CCHH.json",
-   "updated": "2026-12-02.76f221",
+   "updated": "2026-12-03.bba3aa",
    "name": "CCH Holdings Ltd",
    "subtitle": "Nasdaq"
   },
@@ -7256,7 +7256,7 @@
   {
    "id": "CCII",
    "file": "CCII.json",
-   "updated": "2026-12-02.53858e",
+   "updated": "2026-12-03.071cd8",
    "name": "Cohen Circle Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -7431,7 +7431,7 @@
   {
    "id": "CDT",
    "file": "CDT.json",
-   "updated": "2026-12-03.6a9307",
+   "updated": "2026-12-03.499c19",
    "name": "CDT Equity Inc.",
    "subtitle": "Nasdaq"
   },
@@ -7515,7 +7515,7 @@
   {
    "id": "CELU",
    "file": "CELU.json",
-   "updated": "2026-12-03.ea0e78",
+   "updated": "2026-12-03.420d12",
    "name": "Celularity Inc.",
    "subtitle": "Nasdaq"
   },
@@ -7571,7 +7571,7 @@
   {
    "id": "CEPO",
    "file": "CEPO.json",
-   "updated": "2026-12-03.dceb7b",
+   "updated": "2026-12-03.293a43",
    "name": "Cantor Equity Partners I, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -7620,7 +7620,7 @@
   {
    "id": "CETX",
    "file": "CETX.json",
-   "updated": "2026-12-03.3c776d",
+   "updated": "2026-12-03.104db6",
    "name": "Cemtrex Inc.",
    "subtitle": "Nasdaq"
   },
@@ -7718,7 +7718,7 @@
   {
    "id": "CGC",
    "file": "CGC.json",
-   "updated": "2026-12-03.565804",
+   "updated": "2026-12-03.31e2a8",
    "name": "Canopy Growth Corporation",
    "subtitle": "Nasdaq"
   },
@@ -7781,7 +7781,7 @@
   {
    "id": "CGTX",
    "file": "CGTX.json",
-   "updated": "2026-12-03.0adfd1",
+   "updated": "2026-12-03.eca351",
    "name": "Cognition Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -7872,7 +7872,7 @@
   {
    "id": "CHGG",
    "file": "CHGG.json",
-   "updated": "2026-12-03.b633ff",
+   "updated": "2026-12-03.bd2841",
    "name": "Chegg, Inc.",
    "subtitle": "NYSE"
   },
@@ -7963,7 +7963,7 @@
   {
    "id": "CHRS",
    "file": "CHRS.json",
-   "updated": "2026-12-03.716c81",
+   "updated": "2026-12-03.43bf21",
    "name": "Coherus Oncology, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -7977,7 +7977,7 @@
   {
    "id": "CHSN",
    "file": "CHSN.json",
-   "updated": "2026-12-02.3ed084",
+   "updated": "2026-12-03.315099",
    "name": "Chanson International Holding",
    "subtitle": "Nasdaq"
   },
@@ -8145,7 +8145,7 @@
   {
    "id": "CIRC",
    "file": "CIRC.json",
-   "updated": "2026-12-03.645a43",
+   "updated": "2026-12-03.1e4095",
    "name": "Circle8 Group, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -8187,7 +8187,7 @@
   {
    "id": "CJMB",
    "file": "CJMB.json",
-   "updated": "2026-12-03.c14790",
+   "updated": "2026-12-03.9f26e8",
    "name": "Callan JMB Inc.",
    "subtitle": "Nasdaq"
   },
@@ -8292,7 +8292,7 @@
   {
    "id": "CLIK",
    "file": "CLIK.json",
-   "updated": "2026-12-03.fbf576",
+   "updated": "2026-12-03.264e74",
    "name": "Click Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -8306,7 +8306,7 @@
   {
    "id": "CLLS",
    "file": "CLLS.json",
-   "updated": "2026-12-03.252288",
+   "updated": "2026-12-03.0d7fae",
    "name": "Cellectis S.A.",
    "subtitle": "Nasdaq"
   },
@@ -8376,7 +8376,7 @@
   {
    "id": "CLRB",
    "file": "CLRB.json",
-   "updated": "2026-12-03.59a6c3",
+   "updated": "2026-12-03.dfb965",
    "name": "Cellectar Biosciences, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -8565,7 +8565,7 @@
   {
    "id": "CMPX",
    "file": "CMPX.json",
-   "updated": "2026-12-03.92c5db",
+   "updated": "2026-12-03.8f8271",
    "name": "Compass Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -8649,21 +8649,21 @@
   {
    "id": "CNET",
    "file": "CNET.json",
-   "updated": "2026-12-03.305256",
+   "updated": "2026-12-03.c98b2f",
    "name": "ZW Data Action Technologies Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "CNEY",
    "file": "CNEY.json",
-   "updated": "2026-12-03.de0487",
+   "updated": "2026-12-03.965340",
    "name": "CN Energy Group Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "CNF",
    "file": "CNF.json",
-   "updated": "2026-12-03.9dfd42",
+   "updated": "2026-12-03.f8098d",
    "name": "CNFinance Holdings Limited American Depositary Shares, each representing two hun",
    "subtitle": "NYSE"
   },
@@ -8768,14 +8768,14 @@
   {
    "id": "CNSY",
    "file": "CNSY.json",
-   "updated": "2026-12-03.52b6e4",
+   "updated": "2026-12-03.6b1f1a",
    "name": "Cerenome, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "CNTB",
    "file": "CNTB.json",
-   "updated": "2026-12-03.ff2b1f",
+   "updated": "2026-12-03.3aa630",
    "name": "Connect Biopharma Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -8789,7 +8789,7 @@
   {
    "id": "CNTX",
    "file": "CNTX.json",
-   "updated": "2026-12-03.67a845",
+   "updated": "2026-12-03.2bec21",
    "name": "Context Therapeutics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -8999,7 +8999,7 @@
   {
    "id": "COOT",
    "file": "COOT.json",
-   "updated": "2026-12-03.7110c0",
+   "updated": "2026-12-03.49f80d",
    "name": "Australian Oilseeds Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -9146,7 +9146,7 @@
   {
    "id": "CPHI",
    "file": "CPHI.json",
-   "updated": "2026-12-03.3cb68e",
+   "updated": "2026-12-03.b3e773",
    "name": "China Pharma Holdings, Inc.",
    "subtitle": "NYSE American"
   },
@@ -9279,7 +9279,7 @@
   {
    "id": "CRBU",
    "file": "CRBU.json",
-   "updated": "2026-12-03.69f581",
+   "updated": "2026-12-03.319e22",
    "name": "Caribou Biosciences, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -9321,14 +9321,14 @@
   {
    "id": "CRDF",
    "file": "CRDF.json",
-   "updated": "2026-12-03.2f52ad",
+   "updated": "2026-12-03.421b70",
    "name": "Cardiff Oncology, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "CRDL",
    "file": "CRDL.json",
-   "updated": "2026-12-03.8cf2f8",
+   "updated": "2026-12-03.08b464",
    "name": "Cardiol Therapeutics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -9685,7 +9685,7 @@
   {
    "id": "CTAA",
    "file": "CTAA.json",
-   "updated": "2026-12-02.52d817",
+   "updated": "2026-12-03.9f97c4",
    "name": "ClearThink 1 Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -9727,7 +9727,7 @@
   {
    "id": "CTM",
    "file": "CTM.json",
-   "updated": "2026-12-03.5c0dd0",
+   "updated": "2026-12-03.ea54e7",
    "name": "Castellum, Inc.",
    "subtitle": "NYSE American"
   },
@@ -10035,7 +10035,7 @@
   {
    "id": "CVRX",
    "file": "CVRX.json",
-   "updated": "2026-12-03.e574be",
+   "updated": "2026-12-03.00aae3",
    "name": "CVRx, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10098,7 +10098,7 @@
   {
    "id": "CWD",
    "file": "CWD.json",
-   "updated": "2026-12-03.f568a7",
+   "updated": "2026-12-03.0bd002",
    "name": "CaliberCos Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10217,7 +10217,7 @@
   {
    "id": "CYN",
    "file": "CYN.json",
-   "updated": "2026-12-03.75e7f2",
+   "updated": "2026-12-03.0f7af2",
    "name": "Cyngn Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10294,7 +10294,7 @@
   {
    "id": "DAIC",
    "file": "DAIC.json",
-   "updated": "2026-12-03.b921a3",
+   "updated": "2026-12-03.c3e4bd",
    "name": "CID HoldCo, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10343,7 +10343,7 @@
   {
    "id": "DARE",
    "file": "DARE.json",
-   "updated": "2026-12-03.702618",
+   "updated": "2026-12-03.180b50",
    "name": "Dare Bioscience, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10371,7 +10371,7 @@
   {
    "id": "DAVI",
    "file": "DAVI.json",
-   "updated": "2026-12-03.7b73de",
+   "updated": "2026-12-03.abae34",
    "name": "Davion Healthcare Plc",
    "subtitle": "Nasdaq"
   },
@@ -10385,7 +10385,7 @@
   {
    "id": "DBCA",
    "file": "DBCA.json",
-   "updated": "2026-12-03.425069",
+   "updated": "2026-12-03.a9796e",
    "name": "D. Boral Acquisition I Corp.",
    "subtitle": "Nasdaq"
   },
@@ -10399,7 +10399,7 @@
   {
    "id": "DBGI",
    "file": "DBGI.json",
-   "updated": "2026-12-03.570005",
+   "updated": "2026-12-03.cf211c",
    "name": "Digital Brands Group, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10448,7 +10448,7 @@
   {
    "id": "DCGO",
    "file": "DCGO.json",
-   "updated": "2026-12-03.bee79f",
+   "updated": "2026-12-03.dd333b",
    "name": "DocGo Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10490,7 +10490,7 @@
   {
    "id": "DCOY",
    "file": "DCOY.json",
-   "updated": "2026-12-03.dafef5",
+   "updated": "2026-12-03.8cce82",
    "name": "Decoy Therapeutics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10504,7 +10504,7 @@
   {
    "id": "DCX",
    "file": "DCX.json",
-   "updated": "2026-12-03.8d88a2",
+   "updated": "2026-12-03.1e0205",
    "name": "Digital Currency X Technology Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10595,7 +10595,7 @@
   {
    "id": "DEFT",
    "file": "DEFT.json",
-   "updated": "2026-12-03.5c5ce9",
+   "updated": "2026-12-03.a9bd40",
    "name": "Defi Technologies, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -10728,7 +10728,7 @@
   {
    "id": "DGP",
    "file": "DGP.json",
-   "updated": "2026-12-03.34438c",
+   "updated": "2026-12-03.716d9c",
    "name": "DB Gold Double Long ETN due February 15, 2038",
    "subtitle": "NYSE Arca"
   },
@@ -10847,7 +10847,7 @@
   {
    "id": "DIT",
    "file": "DIT.json",
-   "updated": "2026-12-02.dad201",
+   "updated": "2026-12-03.8c73a5",
    "name": "AMCON Distributing Company",
    "subtitle": "NYSE American"
   },
@@ -10959,7 +10959,7 @@
   {
    "id": "DLXY",
    "file": "DLXY.json",
-   "updated": "2026-12-03.96758d",
+   "updated": "2026-12-03.1abf02",
    "name": "Delixy Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -11008,7 +11008,7 @@
   {
    "id": "DMII",
    "file": "DMII.json",
-   "updated": "2026-12-03.e557ef",
+   "updated": "2026-12-03.e361cd",
    "name": "Drugs Made In America Acquisition II Corp.",
    "subtitle": "Nasdaq"
   },
@@ -11050,7 +11050,7 @@
   {
    "id": "DNMX",
    "file": "DNMX.json",
-   "updated": "2026-12-02.b95102",
+   "updated": "2026-12-03.d897fe",
    "name": "Dynamix Corporation III",
    "subtitle": "Nasdaq"
   },
@@ -11134,7 +11134,7 @@
   {
    "id": "DOMH",
    "file": "DOMH.json",
-   "updated": "2026-12-03.1c993a",
+   "updated": "2026-12-03.330ebe",
    "name": "Dominari Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11211,7 +11211,7 @@
   {
    "id": "DPU",
    "file": "DPU.json",
-   "updated": "2026-12-03.d66bed",
+   "updated": "2026-12-03.81b1c9",
    "name": "Nexpu Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -11239,7 +11239,7 @@
   {
    "id": "DRDB",
    "file": "DRDB.json",
-   "updated": "2026-12-02.0d1ed9",
+   "updated": "2026-12-03.d9c7bc",
    "name": "Roman DBDR Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -11274,7 +11274,7 @@
   {
    "id": "DRMA",
    "file": "DRMA.json",
-   "updated": "2026-12-03.5b591d",
+   "updated": "2026-12-03.b69ef5",
    "name": "Dermata Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11309,7 +11309,7 @@
   {
    "id": "DSAC",
    "file": "DSAC.json",
-   "updated": "2026-12-03.9d42f1",
+   "updated": "2026-12-03.6c9569",
    "name": "Daedalus Special Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -11456,7 +11456,7 @@
   {
    "id": "DTSS",
    "file": "DTSS.json",
-   "updated": "2026-12-03.546539",
+   "updated": "2026-12-03.0821ef",
    "name": "Datasea Intelligent Technology Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -11484,7 +11484,7 @@
   {
    "id": "DUO",
    "file": "DUO.json",
-   "updated": "2026-12-03.565d25",
+   "updated": "2026-12-03.be39de",
    "name": "Fangdd Network Group Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -11519,7 +11519,7 @@
   {
    "id": "DVLT",
    "file": "DVLT.json",
-   "updated": "2026-12-03.4b4ba5",
+   "updated": "2026-12-03.a2357f",
    "name": "Datavault AI Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11540,7 +11540,7 @@
   {
    "id": "DWTX",
    "file": "DWTX.json",
-   "updated": "2026-12-03.e1c877",
+   "updated": "2026-12-03.24a7d6",
    "name": "Dogwood Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11568,14 +11568,14 @@
   {
    "id": "DXF",
    "file": "DXF.json",
-   "updated": "2026-12-03.7006ec",
+   "updated": "2026-12-03.4a40d1",
    "name": "Eason Technology Limited American Depositary Shares (each representing sixty-tho",
    "subtitle": "NYSE American"
   },
   {
    "id": "DXLG",
    "file": "DXLG.json",
-   "updated": "2026-12-03.3b0f49",
+   "updated": "2026-12-03.6dd448",
    "name": "Destination XL Group, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11596,7 +11596,7 @@
   {
    "id": "DXST",
    "file": "DXST.json",
-   "updated": "2026-12-03.c8c93f",
+   "updated": "2026-12-03.c55e52",
    "name": "Decent Holding Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11645,7 +11645,7 @@
   {
    "id": "DZZ",
    "file": "DZZ.json",
-   "updated": "2026-12-03.e909e8",
+   "updated": "2026-12-03.15ec0f",
    "name": "DB Gold Double Short ETN due February 15, 2038",
    "subtitle": "NYSE Arca"
   },
@@ -11715,7 +11715,7 @@
   {
    "id": "EBMT",
    "file": "EBMT.json",
-   "updated": "2026-12-02.6b212d",
+   "updated": "2026-12-03.238ef9",
    "name": "Eagle Bancorp Montana, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11820,7 +11820,7 @@
   {
    "id": "ECX",
    "file": "ECX.json",
-   "updated": "2026-12-03.cd196f",
+   "updated": "2026-12-03.9b2038",
    "name": "ECARX Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -11904,14 +11904,14 @@
   {
    "id": "EDUC",
    "file": "EDUC.json",
-   "updated": "2026-12-03.4e5c43",
+   "updated": "2026-12-03.66041d",
    "name": "Educational Development Corporation",
    "subtitle": "Nasdaq"
   },
   {
    "id": "EDVA",
    "file": "EDVA.json",
-   "updated": "2026-12-03.d67613",
+   "updated": "2026-12-03.fffbb9",
    "name": "Endovia Health Sciences, Inc.",
    "subtitle": "NYSE American"
   },
@@ -11995,7 +11995,7 @@
   {
    "id": "EFTY",
    "file": "EFTY.json",
-   "updated": "2026-12-02.ea770d",
+   "updated": "2026-12-03.393795",
    "name": "Etoiles Capital Group Co., Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -12044,7 +12044,7 @@
   {
    "id": "EGHA",
    "file": "EGHA.json",
-   "updated": "2026-12-02.7c0b75",
+   "updated": "2026-12-03.06ca26",
    "name": "EGH Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -12114,7 +12114,7 @@
   {
    "id": "EHTH",
    "file": "EHTH.json",
-   "updated": "2026-12-03.ccf51e",
+   "updated": "2026-12-03.f28eff",
    "name": "eHealth, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -12191,7 +12191,7 @@
   {
    "id": "ELBM",
    "file": "ELBM.json",
-   "updated": "2026-12-03.9c1450",
+   "updated": "2026-12-03.f37b0c",
    "name": "Electra Battery Materials Corporation",
    "subtitle": "Nasdaq"
   },
@@ -12457,7 +12457,7 @@
   {
    "id": "ENGS",
    "file": "ENGS.json",
-   "updated": "2026-12-03.46a1d0",
+   "updated": "2026-12-03.9c5d56",
    "name": "Energys Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -12478,7 +12478,7 @@
   {
    "id": "ENJ",
    "file": "ENJ.json",
-   "updated": "2026-12-02.ea03d1",
+   "updated": "2026-12-03.7ad9a6",
    "name": "Entergy New Orleans, LLC First Mortgage Bonds, 5.0% Series due December 1, 2052",
    "subtitle": "NYSE"
   },
@@ -12541,7 +12541,7 @@
   {
    "id": "ENSC",
    "file": "ENSC.json",
-   "updated": "2026-12-03.8dd3c0",
+   "updated": "2026-12-03.42ecb0",
    "name": "Ensysce Biosciences, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -12730,7 +12730,7 @@
   {
    "id": "EPSM",
    "file": "EPSM.json",
-   "updated": "2026-12-03.bb975d",
+   "updated": "2026-12-03.be13d2",
    "name": "Epsium Enterprise Limited",
    "subtitle": "Nasdaq"
   },
@@ -13073,7 +13073,7 @@
   {
    "id": "ETSS",
    "file": "ETSS.json",
-   "updated": "2026-12-02.6cbeef",
+   "updated": "2026-12-03.4418f7",
    "name": "Energy Transition Special Opportunities",
    "subtitle": "NYSE"
   },
@@ -13115,7 +13115,7 @@
   {
    "id": "EU",
    "file": "EU.json",
-   "updated": "2026-12-03.88e746",
+   "updated": "2026-12-03.b53041",
    "name": "enCore Energy Corp.",
    "subtitle": "Nasdaq"
   },
@@ -13129,7 +13129,7 @@
   {
    "id": "EURK",
    "file": "EURK.json",
-   "updated": "2026-12-02.d01880",
+   "updated": "2026-12-03.2ed1a4",
    "name": "Eureka Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -13192,7 +13192,7 @@
   {
    "id": "EVGN",
    "file": "EVGN.json",
-   "updated": "2026-12-03.7dc3df",
+   "updated": "2026-12-03.3b1c93",
    "name": "Evogene Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -13283,7 +13283,7 @@
   {
    "id": "EVTL",
    "file": "EVTL.json",
-   "updated": "2026-12-03.34192c",
+   "updated": "2026-12-03.e1d45c",
    "name": "Vertical Aerospace Ltd.",
    "subtitle": "NYSE"
   },
@@ -13430,7 +13430,7 @@
   {
    "id": "EXYN",
    "file": "EXYN.json",
-   "updated": "2026-12-03.fafd40",
+   "updated": "2026-12-03.2c9f68",
    "name": "Exyn Technologies, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -13514,7 +13514,7 @@
   {
    "id": "FAMI",
    "file": "FAMI.json",
-   "updated": "2026-12-03.dce152",
+   "updated": "2026-12-03.63882b",
    "name": "Farmmi, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -13549,7 +13549,7 @@
   {
    "id": "FAX",
    "file": "FAX.json",
-   "updated": "2026-12-03.74b1ca",
+   "updated": "2026-12-03.687971",
    "name": "abrdn Asia-Pacific Income Fund, Inc.",
    "subtitle": "NYSE American"
   },
@@ -13605,7 +13605,7 @@
   {
    "id": "FBLG",
    "file": "FBLG.json",
-   "updated": "2026-12-03.0bac85",
+   "updated": "2026-12-03.e991a6",
    "name": "FibroBiologics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -13696,7 +13696,7 @@
   {
    "id": "FCHL",
    "file": "FCHL.json",
-   "updated": "2026-12-02.b47c87",
+   "updated": "2026-12-03.ce0b94",
    "name": "Fitness Champs Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -13871,7 +13871,7 @@
   {
    "id": "FERA",
    "file": "FERA.json",
-   "updated": "2026-12-02.5ff842",
+   "updated": "2026-12-03.3ba79c",
    "name": "Fifth Era Acquisition Corp I",
    "subtitle": "Nasdaq"
   },
@@ -13934,7 +13934,7 @@
   {
    "id": "FFR",
    "file": "FFR.json",
-   "updated": "2026-12-03.d8d6d9",
+   "updated": "2026-12-03.af2a3e",
    "name": "FF EAI Robotics Ecosystem Inc.",
    "subtitle": "Nasdaq"
   },
@@ -13969,7 +13969,7 @@
   {
    "id": "FGII",
    "file": "FGII.json",
-   "updated": "2026-12-03.9ae7f6",
+   "updated": "2026-12-03.c6df2d",
    "name": "FG Imperii Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -14053,7 +14053,7 @@
   {
    "id": "FIGX",
    "file": "FIGX.json",
-   "updated": "2026-12-02.8c604e",
+   "updated": "2026-12-03.04b08a",
    "name": "FIGX Capital Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -14158,7 +14158,7 @@
   {
    "id": "FJDI",
    "file": "FJDI.json",
-   "updated": "2026-12-02.4c71b7",
+   "updated": "2026-12-03.b4d3ad",
    "name": "ARC Group Securities Acquisition I",
    "subtitle": "Nasdaq"
   },
@@ -14186,7 +14186,7 @@
   {
    "id": "FLD",
    "file": "FLD.json",
-   "updated": "2026-12-03.5b4655",
+   "updated": "2026-12-03.bfc0f5",
    "name": "Fold Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -14214,14 +14214,14 @@
   {
    "id": "FLL",
    "file": "FLL.json",
-   "updated": "2026-12-03.0b8460",
+   "updated": "2026-12-03.dfccff",
    "name": "Full House Resorts, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "FLNA",
    "file": "FLNA.json",
-   "updated": "2026-12-03.8b8c78",
+   "updated": "2026-12-03.6d964c",
    "name": "Filana Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -14291,7 +14291,7 @@
   {
    "id": "FLUX",
    "file": "FLUX.json",
-   "updated": "2026-12-03.72cc80",
+   "updated": "2026-12-03.1f39d9",
    "name": "Flux Power Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -14417,7 +14417,7 @@
   {
    "id": "FMY",
    "file": "FMY.json",
-   "updated": "2026-12-03.af1878",
+   "updated": "2026-12-03.c0501a",
    "name": "First Trust Mortgage Income Fund Common Shares of Beneficial Interest",
    "subtitle": "NYSE"
   },
@@ -14466,7 +14466,7 @@
   {
    "id": "FNGR",
    "file": "FNGR.json",
-   "updated": "2026-12-02.75d737",
+   "updated": "2026-12-03.5d2725",
    "name": "FingerMotion, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -14578,7 +14578,7 @@
   {
    "id": "FORTY",
    "file": "FORTY.json",
-   "updated": "2026-12-02.5beabc",
+   "updated": "2026-12-03.42cd9f",
    "name": "Formula Systems (1985) Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -14774,7 +14774,7 @@
   {
    "id": "FRSX",
    "file": "FRSX.json",
-   "updated": "2026-12-03.428f56",
+   "updated": "2026-12-03.fd9a87",
    "name": "Foresight Autonomous Holdings Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -14788,7 +14788,7 @@
   {
    "id": "FRTT",
    "file": "FRTT.json",
-   "updated": "2026-12-03.d94d65",
+   "updated": "2026-12-03.908296",
    "name": "Fort Technology Inc.",
    "subtitle": "Nasdaq"
   },
@@ -14823,7 +14823,7 @@
   {
    "id": "FSHP",
    "file": "FSHP.json",
-   "updated": "2026-12-03.188706",
+   "updated": "2026-12-03.8fbe76",
    "name": "Flag Ship Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -14865,7 +14865,7 @@
   {
    "id": "FSP",
    "file": "FSP.json",
-   "updated": "2026-12-03.b46be2",
+   "updated": "2026-12-03.7cde08",
    "name": "Franklin Street Properties Corp.",
    "subtitle": "NYSE American"
   },
@@ -14921,7 +14921,7 @@
   {
    "id": "FTCI",
    "file": "FTCI.json",
-   "updated": "2026-12-03.e7cde6",
+   "updated": "2026-12-03.2a339e",
    "name": "FTC Solar, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -14963,7 +14963,7 @@
   {
    "id": "FTHA",
    "file": "FTHA.json",
-   "updated": "2026-12-02.fde0ac",
+   "updated": "2026-12-03.383f59",
    "name": "Forefront Tech Holdings Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -15012,7 +15012,7 @@
   {
    "id": "FTRA",
    "file": "FTRA.json",
-   "updated": "2026-12-02.04a199",
+   "updated": "2026-12-03.cadeae",
    "name": "FutureCorp Space Acquisition 1",
    "subtitle": "NYSE"
   },
@@ -15054,7 +15054,7 @@
   {
    "id": "FUFU",
    "file": "FUFU.json",
-   "updated": "2026-12-03.7afa2e",
+   "updated": "2026-12-03.874629",
    "name": "BitFuFu Inc.",
    "subtitle": "Nasdaq"
   },
@@ -15103,7 +15103,7 @@
   {
    "id": "FURY",
    "file": "FURY.json",
-   "updated": "2026-12-03.47d356",
+   "updated": "2026-12-03.105d77",
    "name": "Fury Gold Mines Limited Common Shares",
    "subtitle": "NYSE American"
   },
@@ -15131,7 +15131,7 @@
   {
    "id": "FVAV",
    "file": "FVAV.json",
-   "updated": "2026-12-03.d60092",
+   "updated": "2026-12-03.531cbb",
    "name": "Fortress Value Acquisition Corp. V",
    "subtitle": "Nasdaq"
   },
@@ -15166,7 +15166,7 @@
   {
    "id": "FWAC",
    "file": "FWAC.json",
-   "updated": "2026-12-02.f289bb",
+   "updated": "2026-12-03.576b26",
    "name": "Futurewave Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -15208,7 +15208,7 @@
   {
    "id": "FXAC",
    "file": "FXAC.json",
-   "updated": "2026-12-02.dcdb60",
+   "updated": "2026-12-03.65e765",
    "name": "FortuneX Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -15362,7 +15362,7 @@
   {
    "id": "GBR",
    "file": "GBR.json",
-   "updated": "2026-12-03.095148",
+   "updated": "2026-12-03.e71fad",
    "name": "New Concept Energy, Inc",
    "subtitle": "NYSE American"
   },
@@ -15383,7 +15383,7 @@
   {
    "id": "GCDT",
    "file": "GCDT.json",
-   "updated": "2026-12-02.fe49d3",
+   "updated": "2026-12-03.90eda9",
    "name": "Green Circle Decarbonize Technology Limited",
    "subtitle": "NYSE American"
   },
@@ -15425,7 +15425,7 @@
   {
    "id": "GCTK",
    "file": "GCTK.json",
-   "updated": "2026-12-03.dc82c0",
+   "updated": "2026-12-03.85495b",
    "name": "GlucoTrack, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -15516,7 +15516,7 @@
   {
    "id": "GDTC",
    "file": "GDTC.json",
-   "updated": "2026-12-03.f6b576",
+   "updated": "2026-12-03.ef563b",
    "name": "CytoMed Therapeutics Limited",
    "subtitle": "Nasdaq"
   },
@@ -15579,7 +15579,7 @@
   {
    "id": "GELS",
    "file": "GELS.json",
-   "updated": "2026-12-03.98d2f1",
+   "updated": "2026-12-03.5598b0",
    "name": "Gelteq Limited",
    "subtitle": "Nasdaq"
   },
@@ -15621,7 +15621,7 @@
   {
    "id": "GENK",
    "file": "GENK.json",
-   "updated": "2026-12-03.000f82",
+   "updated": "2026-12-03.0ea552",
    "name": "GEN Restaurant Group, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -15642,7 +15642,7 @@
   {
    "id": "GERN",
    "file": "GERN.json",
-   "updated": "2026-12-03.f84975",
+   "updated": "2026-12-03.9a0d29",
    "name": "Geron Corporation",
    "subtitle": "Nasdaq"
   },
@@ -15782,7 +15782,7 @@
   {
    "id": "GHG",
    "file": "GHG.json",
-   "updated": "2026-12-03.66140c",
+   "updated": "2026-12-03.51e79e",
    "name": "GreenTree Hospitality Group Ltd. American depositary shares, each representing o",
    "subtitle": "NYSE"
   },
@@ -15880,7 +15880,7 @@
   {
    "id": "GIPR",
    "file": "GIPR.json",
-   "updated": "2026-12-03.60f01e",
+   "updated": "2026-12-03.08cadd",
    "name": "Generation Income Properties Inc.",
    "subtitle": "Nasdaq"
   },
@@ -15922,42 +15922,42 @@
   {
    "id": "GJH",
    "file": "GJH.json",
-   "updated": "2026-12-02.a1e16b",
+   "updated": "2026-12-03.7fdf3b",
    "name": "Synthetic Fixed-Income Securities Inc 6.375% (STRATS) Cl A-1",
    "subtitle": "NYSE"
   },
   {
    "id": "GJO",
    "file": "GJO.json",
-   "updated": "2026-12-02.2b9de8",
+   "updated": "2026-12-03.e36e54",
    "name": "Synthetic Fixed-Income Securities, Inc. on behalf of STRATS(SM) Trust for Wal-Ma",
    "subtitle": "NYSE"
   },
   {
    "id": "GJP",
    "file": "GJP.json",
-   "updated": "2026-12-02.20d72d",
+   "updated": "2026-12-03.08146a",
    "name": "Synthetic Fixed-Income Securities, Inc. on behalf of STRATS (SM) Trust for Domin",
    "subtitle": "NYSE"
   },
   {
    "id": "GJR",
    "file": "GJR.json",
-   "updated": "2026-12-02.e3547a",
+   "updated": "2026-12-03.a9e2b4",
    "name": "Synthetic Fixed-Income Securities, Inc. STRATS Trust for Procter&Gamble Securiti",
    "subtitle": "NYSE"
   },
   {
    "id": "GJS",
    "file": "GJS.json",
-   "updated": "2026-12-02.f9ff24",
+   "updated": "2026-12-03.7b6558",
    "name": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities, ",
    "subtitle": "NYSE"
   },
   {
    "id": "GJT",
    "file": "GJT.json",
-   "updated": "2026-12-02.47e9b1",
+   "updated": "2026-12-03.1ebcb4",
    "name": "Synthetic Fixed-Income Securities, Inc. Floating Rate Structured Repackaged Asse",
    "subtitle": "NYSE"
   },
@@ -16006,7 +16006,7 @@
   {
    "id": "GLDG",
    "file": "GLDG.json",
-   "updated": "2026-12-03.f97b79",
+   "updated": "2026-12-03.2b485f",
    "name": "GoldMining Inc. Common Shares",
    "subtitle": "NYSE American"
   },
@@ -16174,7 +16174,7 @@
   {
    "id": "GMHS",
    "file": "GMHS.json",
-   "updated": "2026-12-03.667f77",
+   "updated": "2026-12-03.8ba5fa",
    "name": "Gamehaus Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -16251,7 +16251,7 @@
   {
    "id": "GNS",
    "file": "GNS.json",
-   "updated": "2026-12-03.53997a",
+   "updated": "2026-12-03.67e4eb",
    "name": "Genius Group Limited",
    "subtitle": "NYSE American"
   },
@@ -16300,7 +16300,7 @@
   {
    "id": "GOAI",
    "file": "GOAI.json",
-   "updated": "2026-12-03.dd1233",
+   "updated": "2026-12-03.6cd064",
    "name": "Eva Live Inc.",
    "subtitle": "Nasdaq"
   },
@@ -16412,7 +16412,7 @@
   {
    "id": "GPAT",
    "file": "GPAT.json",
-   "updated": "2026-12-02.b61fd9",
+   "updated": "2026-12-03.e9a0ee",
    "name": "GP-Act III Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -16489,14 +16489,14 @@
   {
    "id": "GPRO",
    "file": "GPRO.json",
-   "updated": "2026-12-03.a5b21f",
+   "updated": "2026-12-03.b96ce5",
    "name": "GoPro, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "GPUS",
    "file": "GPUS.json",
-   "updated": "2026-12-03.8ddd7e",
+   "updated": "2026-12-03.48d448",
    "name": "Hyperscale Data, Inc.",
    "subtitle": "NYSE American"
   },
@@ -16559,7 +16559,7 @@
   {
    "id": "GRF",
    "file": "GRF.json",
-   "updated": "2026-12-03.6be3f4",
+   "updated": "2026-12-03.42a47e",
    "name": "Eagle Capital Growth Fund, Inc.",
    "subtitle": "NYSE American"
   },
@@ -16622,7 +16622,7 @@
   {
    "id": "GROV",
    "file": "GROV.json",
-   "updated": "2026-12-03.0e003f",
+   "updated": "2026-12-03.376a52",
    "name": "Grove Collaborative Holdings, Inc.",
    "subtitle": "NYSE"
   },
@@ -16720,7 +16720,7 @@
   {
    "id": "GSHR",
    "file": "GSHR.json",
-   "updated": "2026-12-02.2c4086",
+   "updated": "2026-12-03.a078be",
    "name": "Gesher Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -16734,7 +16734,7 @@
   {
    "id": "GSIW",
    "file": "GSIW.json",
-   "updated": "2026-12-02.776543",
+   "updated": "2026-12-03.4b3929",
    "name": "Garden Stage Limited",
    "subtitle": "Nasdaq"
   },
@@ -16769,21 +16769,21 @@
   {
    "id": "GSRV",
    "file": "GSRV.json",
-   "updated": "2026-12-02.f18b63",
+   "updated": "2026-12-03.be7c49",
    "name": "GSR V Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "GSUN",
    "file": "GSUN.json",
-   "updated": "2026-12-03.89a6c5",
+   "updated": "2026-12-03.3258ed",
    "name": "Golden Sun Technology Group Limited",
    "subtitle": "Nasdaq"
   },
   {
    "id": "GT",
    "file": "GT.json",
-   "updated": "2026-12-03.942288",
+   "updated": "2026-12-03.dbb537",
    "name": "The Goodyear Tire & Rubber Company",
    "subtitle": "Nasdaq"
   },
@@ -16804,7 +16804,7 @@
   {
    "id": "GTEC",
    "file": "GTEC.json",
-   "updated": "2026-12-03.c1815e",
+   "updated": "2026-12-03.8f76b8",
    "name": "Greenland Technologies Holding Corporation",
    "subtitle": "Nasdaq"
   },
@@ -16818,7 +16818,7 @@
   {
    "id": "GTERA",
    "file": "GTERA.json",
-   "updated": "2026-12-02.98f08f",
+   "updated": "2026-12-03.96d717",
    "name": "Globa Terra Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -16909,7 +16909,7 @@
   {
    "id": "GUTS",
    "file": "GUTS.json",
-   "updated": "2026-12-03.bfe340",
+   "updated": "2026-12-03.46a722",
    "name": "Fractyl Health, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -16958,7 +16958,7 @@
   {
    "id": "GXAI",
    "file": "GXAI.json",
-   "updated": "2026-12-03.120c18",
+   "updated": "2026-12-03.8aa203",
    "name": "Gaxos.ai Inc.",
    "subtitle": "Nasdaq"
   },
@@ -16972,7 +16972,7 @@
   {
    "id": "GYGY",
    "file": "GYGY.json",
-   "updated": "2026-12-03.c724fa",
+   "updated": "2026-12-03.ae7783",
    "name": "Game Your Game, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -17000,7 +17000,7 @@
   {
    "id": "HACQ",
    "file": "HACQ.json",
-   "updated": "2026-12-02.c11ef5",
+   "updated": "2026-12-03.e3c94e",
    "name": "HCM IV Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -17028,7 +17028,7 @@
   {
    "id": "HAIN",
    "file": "HAIN.json",
-   "updated": "2026-12-03.81a5e6",
+   "updated": "2026-12-03.515aa2",
    "name": "The Hain Celestial Group, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -17049,7 +17049,7 @@
   {
    "id": "HAO",
    "file": "HAO.json",
-   "updated": "2026-12-03.524275",
+   "updated": "2026-12-03.48da5f",
    "name": "Haoxi Health Technology Limited",
    "subtitle": "Nasdaq"
   },
@@ -17077,7 +17077,7 @@
   {
    "id": "HAVA",
    "file": "HAVA.json",
-   "updated": "2026-12-02.06b709",
+   "updated": "2026-12-03.7b8552",
    "name": "Harvard Ave Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -17133,7 +17133,7 @@
   {
    "id": "HBNB",
    "file": "HBNB.json",
-   "updated": "2026-12-02.b593bd",
+   "updated": "2026-12-03.4af6d6",
    "name": "Hotel101 Global Holdings Corp.",
    "subtitle": "Nasdaq"
   },
@@ -17189,7 +17189,7 @@
   {
    "id": "HCHL",
    "file": "HCHL.json",
-   "updated": "2026-12-02.df6f6a",
+   "updated": "2026-12-03.04b209",
    "name": "Happy City Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -17224,7 +17224,7 @@
   {
    "id": "HCMA",
    "file": "HCMA.json",
-   "updated": "2026-12-02.bd811a",
+   "updated": "2026-12-03.5409f2",
    "name": "HCM III Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -17245,7 +17245,7 @@
   {
    "id": "HCWB",
    "file": "HCWB.json",
-   "updated": "2026-12-03.234ecd",
+   "updated": "2026-12-03.8a8f84",
    "name": "HCW Biologics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -17266,7 +17266,7 @@
   {
    "id": "HDL",
    "file": "HDL.json",
-   "updated": "2026-12-03.936bbd",
+   "updated": "2026-12-03.929f2a",
    "name": "SUPER HI INTERNATIONAL HOLDING LTD.",
    "subtitle": "Nasdaq"
   },
@@ -17448,7 +17448,7 @@
   {
    "id": "HIHO",
    "file": "HIHO.json",
-   "updated": "2026-12-03.a9a8c2",
+   "updated": "2026-12-03.44e97e",
    "name": "Highway Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -17497,7 +17497,7 @@
   {
    "id": "HIT",
    "file": "HIT.json",
-   "updated": "2026-12-03.7542f8",
+   "updated": "2026-12-03.0e25a5",
    "name": "Health In Tech, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -17532,7 +17532,7 @@
   {
    "id": "HKD",
    "file": "HKD.json",
-   "updated": "2026-12-03.f19d65",
+   "updated": "2026-12-03.59ed81",
    "name": "AMTD Digital Inc. American Depositary Shares (every five of which represent two",
    "subtitle": "NYSE"
   },
@@ -17616,7 +17616,7 @@
   {
    "id": "HLSQ",
    "file": "HLSQ.json",
-   "updated": "2026-12-03.466e20",
+   "updated": "2026-12-03.186456",
    "name": "Tessera Defense and Homeland Security Inc.",
    "subtitle": "NYSE American"
   },
@@ -17630,7 +17630,7 @@
   {
    "id": "HLXC",
    "file": "HLXC.json",
-   "updated": "2026-12-02.a0e952",
+   "updated": "2026-12-03.fe425e",
    "name": "Helix Acquisition Corp. III",
    "subtitle": "Nasdaq"
   },
@@ -17714,7 +17714,7 @@
   {
    "id": "HODO",
    "file": "HODO.json",
-   "updated": "2026-12-03.769dd4",
+   "updated": "2026-12-03.748b7f",
    "name": "House of Doge Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18015,7 +18015,7 @@
   {
    "id": "HST",
    "file": "HST.json",
-   "updated": "2026-12-03.ad65e2",
+   "updated": "2026-12-03.50ec31",
    "name": "Host Hotels & Resorts, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18148,7 +18148,7 @@
   {
    "id": "HUBG",
    "file": "HUBG.json",
-   "updated": "2026-12-03.a7a11d",
+   "updated": "2026-12-03.e1c325",
    "name": "Hub Group, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18176,7 +18176,7 @@
   {
    "id": "HUHU",
    "file": "HUHU.json",
-   "updated": "2026-12-03.6e7643",
+   "updated": "2026-12-03.07b0dc",
    "name": "HUHUTECH International Group Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18197,7 +18197,7 @@
   {
    "id": "HUMA",
    "file": "HUMA.json",
-   "updated": "2026-12-03.45fa52",
+   "updated": "2026-12-03.09ce15",
    "name": "Humacyte, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18323,7 +18323,7 @@
   {
    "id": "HYFT",
    "file": "HYFT.json",
-   "updated": "2026-12-03.555de5",
+   "updated": "2026-12-03.bb9ce3",
    "name": "MindWalk Holdings Corp.",
    "subtitle": "Nasdaq"
   },
@@ -18365,7 +18365,7 @@
   {
    "id": "HYPR",
    "file": "HYPR.json",
-   "updated": "2026-12-03.6889d4",
+   "updated": "2026-12-03.9c9c3f",
    "name": "Hyperfine, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18400,7 +18400,7 @@
   {
    "id": "IACQ",
    "file": "IACQ.json",
-   "updated": "2026-12-02.632096",
+   "updated": "2026-12-03.de29cc",
    "name": "Irenic Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -18442,7 +18442,7 @@
   {
    "id": "IBAC",
    "file": "IBAC.json",
-   "updated": "2026-12-02.ee19a5",
+   "updated": "2026-12-03.64fb22",
    "name": "IB Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -18470,7 +18470,7 @@
   {
    "id": "IBIO",
    "file": "IBIO.json",
-   "updated": "2026-12-03.39ec72",
+   "updated": "2026-12-03.61fe6b",
    "name": "iBio, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18561,7 +18561,7 @@
   {
    "id": "ICG",
    "file": "ICG.json",
-   "updated": "2026-12-03.0fc974",
+   "updated": "2026-12-03.30947d",
    "name": "Intchains Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -18673,7 +18673,7 @@
   {
    "id": "IDXX",
    "file": "IDXX.json",
-   "updated": "2026-12-03.d80348",
+   "updated": "2026-12-03.8869e6",
    "name": "IDEXX Laboratories, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -18757,14 +18757,14 @@
   {
    "id": "IGAC",
    "file": "IGAC.json",
-   "updated": "2026-12-02.cf9d38",
+   "updated": "2026-12-03.e3d1a2",
    "name": "Invest Green Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
   {
    "id": "IGC",
    "file": "IGC.json",
-   "updated": "2026-12-03.b45ae3",
+   "updated": "2026-12-03.3691df",
    "name": "IGC Pharma, Inc.",
    "subtitle": "NYSE American"
   },
@@ -18827,7 +18827,7 @@
   {
    "id": "IHT",
    "file": "IHT.json",
-   "updated": "2026-12-03.605c60",
+   "updated": "2026-12-03.7372d5",
    "name": "InnSuites Hospitality Trust Shares of Beneficial Interest",
    "subtitle": "NYSE American"
   },
@@ -18932,7 +18932,7 @@
   {
    "id": "IMCC",
    "file": "IMCC.json",
-   "updated": "2026-12-03.1dbd2e",
+   "updated": "2026-12-03.499a98",
    "name": "IM Cannabis Corp.",
    "subtitle": "Nasdaq"
   },
@@ -18988,7 +18988,7 @@
   {
    "id": "IMNN",
    "file": "IMNN.json",
-   "updated": "2026-12-03.087fbb",
+   "updated": "2026-12-03.92ce6f",
    "name": "Imunon, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19016,7 +19016,7 @@
   {
    "id": "IMRN",
    "file": "IMRN.json",
-   "updated": "2026-12-03.81d26a",
+   "updated": "2026-12-03.b670d1",
    "name": "Immuron Limited",
    "subtitle": "Nasdaq"
   },
@@ -19072,7 +19072,7 @@
   {
    "id": "INAB",
    "file": "INAB.json",
-   "updated": "2026-12-03.4bbc1a",
+   "updated": "2026-12-03.22ed4a",
    "name": "IN8bio, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19401,7 +19401,7 @@
   {
    "id": "INUV",
    "file": "INUV.json",
-   "updated": "2026-12-03.8647e6",
+   "updated": "2026-12-03.9e3076",
    "name": "Inuvo, Inc.",
    "subtitle": "NYSE American"
   },
@@ -19443,7 +19443,7 @@
   {
    "id": "INVZ",
    "file": "INVZ.json",
-   "updated": "2026-12-02.b02342",
+   "updated": "2026-12-03.73a3cc",
    "name": "Innoviz Technologies Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -19527,7 +19527,7 @@
   {
    "id": "IPDN",
    "file": "IPDN.json",
-   "updated": "2026-12-03.c1dcb9",
+   "updated": "2026-12-03.705a7e",
    "name": "Professional Diversity Network, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19555,7 +19555,7 @@
   {
    "id": "IPHX",
    "file": "IPHX.json",
-   "updated": "2026-12-03.7b21b5",
+   "updated": "2026-12-03.146bea",
    "name": "Inflection Point Acquisition Corp. VIII",
    "subtitle": "Nasdaq"
   },
@@ -19590,7 +19590,7 @@
   {
    "id": "IPVV",
    "file": "IPVV.json",
-   "updated": "2026-12-02.efc206",
+   "updated": "2026-12-03.720744",
    "name": "InterPrivate Investment Partners V, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19625,7 +19625,7 @@
   {
    "id": "IQ",
    "file": "IQ.json",
-   "updated": "2026-12-03.4f85ec",
+   "updated": "2026-12-03.8aaa0a",
    "name": "iQIYI, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19646,7 +19646,7 @@
   {
    "id": "IQST",
    "file": "IQST.json",
-   "updated": "2026-12-03.d73354",
+   "updated": "2026-12-03.226362",
    "name": "iQSTEL Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19702,7 +19702,7 @@
   {
    "id": "IRIX",
    "file": "IRIX.json",
-   "updated": "2026-12-03.faa8e6",
+   "updated": "2026-12-03.bf823f",
    "name": "IRIDEX Corporation",
    "subtitle": "Nasdaq"
   },
@@ -19779,7 +19779,7 @@
   {
    "id": "ISNR",
    "file": "ISNR.json",
-   "updated": "2026-12-02.ecab20",
+   "updated": "2026-12-03.f42694",
    "name": "Snow Rothschild Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -19919,7 +19919,7 @@
   {
    "id": "IVDA",
    "file": "IVDA.json",
-   "updated": "2026-12-03.a43660",
+   "updated": "2026-12-03.167a4c",
    "name": "Iveda Solutions, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19982,7 +19982,7 @@
   {
    "id": "IZM",
    "file": "IZM.json",
-   "updated": "2026-12-03.3b93f6",
+   "updated": "2026-12-03.4a3672",
    "name": "ICZOOM Group Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20003,14 +20003,14 @@
   {
    "id": "JACS",
    "file": "JACS.json",
-   "updated": "2026-12-02.6a8264",
+   "updated": "2026-12-03.b7a5bd",
    "name": "Jackson Acquisition Company II",
    "subtitle": "NYSE"
   },
   {
    "id": "JAGU",
    "file": "JAGU.json",
-   "updated": "2026-12-03.5ee3f0",
+   "updated": "2026-12-03.56f13c",
    "name": "Jaguar Uranium Corp.",
    "subtitle": "NYSE American"
   },
@@ -20094,7 +20094,7 @@
   {
    "id": "JBK",
    "file": "JBK.json",
-   "updated": "2026-12-02.584d12",
+   "updated": "2026-12-03.7a607b",
    "name": "Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I",
    "subtitle": "NYSE"
   },
@@ -20192,7 +20192,7 @@
   {
    "id": "JELD",
    "file": "JELD.json",
-   "updated": "2026-12-03.ed9bca",
+   "updated": "2026-12-03.f6779f",
    "name": "JELD-WEN Holding, Inc.",
    "subtitle": "NYSE"
   },
@@ -20234,7 +20234,7 @@
   {
    "id": "JFU",
    "file": "JFU.json",
-   "updated": "2026-12-03.b3a732",
+   "updated": "2026-12-03.30acd1",
    "name": "9F Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20395,7 +20395,7 @@
   {
    "id": "JONE",
    "file": "JONE.json",
-   "updated": "2026-12-02.0ab220",
+   "updated": "2026-12-03.969d94",
    "name": "Jones Ventures INTL Acquisition1 Corp",
    "subtitle": "Nasdaq"
   },
@@ -20465,7 +20465,7 @@
   {
    "id": "JTAI",
    "file": "JTAI.json",
-   "updated": "2026-12-03.bbd9e3",
+   "updated": "2026-12-03.dd2d73",
    "name": "Jet.AI Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20500,7 +20500,7 @@
   {
    "id": "JXG",
    "file": "JXG.json",
-   "updated": "2026-12-03.d4d836",
+   "updated": "2026-12-03.216576",
    "name": "JX Luxventure Group Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20528,7 +20528,7 @@
   {
    "id": "JZ",
    "file": "JZ.json",
-   "updated": "2026-12-03.09cb65",
+   "updated": "2026-12-03.2c8339",
    "name": "Jianzhi Education Technology Group Company Limited",
    "subtitle": "Nasdaq"
   },
@@ -20563,7 +20563,7 @@
   {
    "id": "KAPA",
    "file": "KAPA.json",
-   "updated": "2026-12-03.d33935",
+   "updated": "2026-12-03.2f16c8",
    "name": "Kairos Pharma, Ltd.",
    "subtitle": "NYSE American"
   },
@@ -20612,7 +20612,7 @@
   {
    "id": "KBON",
    "file": "KBON.json",
-   "updated": "2026-12-02.cd7ccd",
+   "updated": "2026-12-03.fb59f6",
    "name": "Karbon Capital Partners Corp.",
    "subtitle": "Nasdaq"
   },
@@ -20640,7 +20640,7 @@
   {
    "id": "KCHV",
    "file": "KCHV.json",
-   "updated": "2026-12-02.05dad8",
+   "updated": "2026-12-03.3f66a3",
    "name": "Kochav Defense Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -20689,7 +20689,7 @@
   {
    "id": "KELYB",
    "file": "KELYB.json",
-   "updated": "2026-12-02.cca301",
+   "updated": "2026-12-03.5c991a",
    "name": "Kelly Services, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20738,7 +20738,7 @@
   {
    "id": "KEYY",
    "file": "KEYY.json",
-   "updated": "2026-12-02.8819ce",
+   "updated": "2026-12-03.fd0f95",
    "name": "Keystone Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -20759,7 +20759,7 @@
   {
    "id": "KFII",
    "file": "KFII.json",
-   "updated": "2026-12-02.aedcf1",
+   "updated": "2026-12-03.4e64fd",
    "name": "K&F Growth Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -21081,14 +21081,14 @@
   {
    "id": "KOYN",
    "file": "KOYN.json",
-   "updated": "2026-12-02.12525a",
+   "updated": "2026-12-03.0e80e2",
    "name": "CSLM Digital Asset Acquisition Corp III",
    "subtitle": "Nasdaq"
   },
   {
    "id": "KPET",
    "file": "KPET.json",
-   "updated": "2026-12-02.c0152e",
+   "updated": "2026-12-03.706327",
    "name": "KPET Ultra Paceline Corporation",
    "subtitle": "NYSE"
   },
@@ -21102,7 +21102,7 @@
   {
    "id": "KPRX",
    "file": "KPRX.json",
-   "updated": "2026-12-03.55f94c",
+   "updated": "2026-12-03.00a139",
    "name": "Kiora Pharmaceuticals, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21123,7 +21123,7 @@
   {
    "id": "KRAQ",
    "file": "KRAQ.json",
-   "updated": "2026-12-02.726bb8",
+   "updated": "2026-12-03.6c3830",
    "name": "KRAKacquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -21151,7 +21151,7 @@
   {
    "id": "KRKR",
    "file": "KRKR.json",
-   "updated": "2026-12-03.67a069",
+   "updated": "2026-12-03.190398",
    "name": "36Kr Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21242,7 +21242,7 @@
   {
    "id": "KSCP",
    "file": "KSCP.json",
-   "updated": "2026-12-03.898624",
+   "updated": "2026-12-03.ed7e5e",
    "name": "Knightscope, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21291,7 +21291,7 @@
   {
    "id": "KTN",
    "file": "KTN.json",
-   "updated": "2026-12-03.2c221c",
+   "updated": "2026-12-03.14ec74",
    "name": "Structured Products Corp 8.205% CorTS 8.205% Corporate Backed Trust Securities (",
    "subtitle": "NYSE"
   },
@@ -21305,7 +21305,7 @@
   {
    "id": "KTTA",
    "file": "KTTA.json",
-   "updated": "2026-12-03.63c198",
+   "updated": "2026-12-03.215649",
    "name": "Pasithea Therapeutics Corp.",
    "subtitle": "Nasdaq"
   },
@@ -21333,7 +21333,7 @@
   {
    "id": "KUST",
    "file": "KUST.json",
-   "updated": "2026-12-03.2877f4",
+   "updated": "2026-12-03.7f44b9",
    "name": "Kustom Entertainment, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21438,7 +21438,7 @@
   {
    "id": "LABT",
    "file": "LABT.json",
-   "updated": "2026-12-03.aecf3e",
+   "updated": "2026-12-03.9ea684",
    "name": "Lakewood-Amedex Biotherapeutics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21473,7 +21473,7 @@
   {
    "id": "LAFA",
    "file": "LAFA.json",
-   "updated": "2026-12-02.36fc18",
+   "updated": "2026-12-03.584904",
    "name": "LaFayette Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -21522,7 +21522,7 @@
   {
    "id": "LASE",
    "file": "LASE.json",
-   "updated": "2026-12-03.eb1723",
+   "updated": "2026-12-03.f55d62",
    "name": "Laser Photonics Corporation",
    "subtitle": "Nasdaq"
   },
@@ -21557,7 +21557,7 @@
   {
    "id": "LAWR",
    "file": "LAWR.json",
-   "updated": "2026-12-02.faa387",
+   "updated": "2026-12-03.16e433",
    "name": "Robot Consulting Co., Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -21620,7 +21620,7 @@
   {
    "id": "LCCC",
    "file": "LCCC.json",
-   "updated": "2026-12-02.722a77",
+   "updated": "2026-12-03.aaf21a",
    "name": "Lakeshore Acquisition III Corp.",
    "subtitle": "Nasdaq"
   },
@@ -21662,7 +21662,7 @@
   {
    "id": "LCTX",
    "file": "LCTX.json",
-   "updated": "2026-12-03.92878e",
+   "updated": "2026-12-03.33b900",
    "name": "Lineage Cell Therapeutics, Inc.",
    "subtitle": "NYSE American"
   },
@@ -21683,7 +21683,7 @@
   {
    "id": "LDI",
    "file": "LDI.json",
-   "updated": "2026-12-03.66082d",
+   "updated": "2026-12-03.3e95d4",
    "name": "loanDepot, Inc.",
    "subtitle": "NYSE"
   },
@@ -21711,7 +21711,7 @@
   {
    "id": "LECO",
    "file": "LECO.json",
-   "updated": "2026-12-03.351286",
+   "updated": "2026-12-03.77bb6c",
    "name": "Lincoln Electric Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -21746,7 +21746,7 @@
   {
    "id": "LEGO",
    "file": "LEGO.json",
-   "updated": "2026-12-02.053117",
+   "updated": "2026-12-03.b2e3dd",
    "name": "Legato Merger Corp. IV",
    "subtitle": "NYSE American"
   },
@@ -21928,14 +21928,14 @@
   {
    "id": "LGO",
    "file": "LGO.json",
-   "updated": "2026-12-03.9c6c60",
+   "updated": "2026-12-03.8e1331",
    "name": "Largo Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "LGPS",
    "file": "LGPS.json",
-   "updated": "2026-12-03.c359d1",
+   "updated": "2026-12-03.a50215",
    "name": "LogProstyle Inc. Common Shares",
    "subtitle": "NYSE American"
   },
@@ -21991,7 +21991,7 @@
   {
    "id": "LIDR",
    "file": "LIDR.json",
-   "updated": "2026-12-03.58f1c4",
+   "updated": "2026-12-03.b7d0ec",
    "name": "AEye, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22096,7 +22096,7 @@
   {
    "id": "LIQT",
    "file": "LIQT.json",
-   "updated": "2026-12-03.1fbc3c",
+   "updated": "2026-12-03.829cf0",
    "name": "LiqTech International, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22117,7 +22117,7 @@
   {
    "id": "LITS",
    "file": "LITS.json",
-   "updated": "2026-12-03.9a7cba",
+   "updated": "2026-12-03.3dfddb",
    "name": "Lite Strategy, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22383,7 +22383,7 @@
   {
    "id": "LOT",
    "file": "LOT.json",
-   "updated": "2026-12-03.365948",
+   "updated": "2026-12-03.ac5d75",
    "name": "Lotus Technology Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22411,7 +22411,7 @@
   {
    "id": "LPAA",
    "file": "LPAA.json",
-   "updated": "2026-12-02.f51113",
+   "updated": "2026-12-03.5cd4b2",
    "name": "Launch One Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -22432,7 +22432,7 @@
   {
    "id": "LPCV",
    "file": "LPCV.json",
-   "updated": "2026-12-02.4e4563",
+   "updated": "2026-12-03.ec72d2",
    "name": "Launchpad Cadenza Acquisition Corp I",
    "subtitle": "Nasdaq"
   },
@@ -22593,7 +22593,7 @@
   {
    "id": "LTGR",
    "file": "LTGR.json",
-   "updated": "2026-12-02.96748d",
+   "updated": "2026-12-03.f72444",
    "name": "Long Table Growth Corp.",
    "subtitle": "Nasdaq"
   },
@@ -22614,7 +22614,7 @@
   {
    "id": "LTRN",
    "file": "LTRN.json",
-   "updated": "2026-12-03.017a57",
+   "updated": "2026-12-03.3e40f6",
    "name": "Lantern Pharma Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22635,7 +22635,7 @@
   {
    "id": "LUCD",
    "file": "LUCD.json",
-   "updated": "2026-12-03.dec496",
+   "updated": "2026-12-03.0b1f5e",
    "name": "Lucid Diagnostics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22649,7 +22649,7 @@
   {
    "id": "LUCY",
    "file": "LUCY.json",
-   "updated": "2026-12-03.2c028b",
+   "updated": "2026-12-03.a82688",
    "name": "Innovative Eyewear, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -22740,7 +22740,7 @@
   {
    "id": "LWAC",
    "file": "LWAC.json",
-   "updated": "2026-12-02.aae927",
+   "updated": "2026-12-03.a96add",
    "name": "LightWave Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -22761,7 +22761,7 @@
   {
    "id": "LX",
    "file": "LX.json",
-   "updated": "2026-12-03.8a8d7b",
+   "updated": "2026-12-03.572a0f",
    "name": "LexinFintech Holdings Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -22880,7 +22880,7 @@
   {
    "id": "LZMH",
    "file": "LZMH.json",
-   "updated": "2026-12-03.1aa965",
+   "updated": "2026-12-03.a9e465",
    "name": "LZ Technology Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -22922,14 +22922,14 @@
   {
    "id": "MACI",
    "file": "MACI.json",
-   "updated": "2026-12-02.10d962",
+   "updated": "2026-12-03.f96f63",
    "name": "Melar Acquisition Corp. I",
    "subtitle": "Nasdaq"
   },
   {
    "id": "MAGH",
    "file": "MAGH.json",
-   "updated": "2026-12-02.df32ac",
+   "updated": "2026-12-03.4de89b",
    "name": "Magnitude International Ltd",
    "subtitle": "Nasdaq"
   },
@@ -23090,7 +23090,7 @@
   {
    "id": "MAYS",
    "file": "MAYS.json",
-   "updated": "2026-12-02.3299ea",
+   "updated": "2026-12-03.133cc9",
    "name": "J. W. Mays, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23153,7 +23153,7 @@
   {
    "id": "MBIO",
    "file": "MBIO.json",
-   "updated": "2026-12-03.c3aec0",
+   "updated": "2026-12-03.22afa0",
    "name": "Mustang Bio, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23167,7 +23167,7 @@
   {
    "id": "MBOT",
    "file": "MBOT.json",
-   "updated": "2026-12-03.bf01f3",
+   "updated": "2026-12-03.48d821",
    "name": "Microbot Medical Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23188,7 +23188,7 @@
   {
    "id": "MBVI",
    "file": "MBVI.json",
-   "updated": "2026-12-02.1101a8",
+   "updated": "2026-12-03.29f926",
    "name": "M3-Brigade Acquisition VI Corp.",
    "subtitle": "Nasdaq"
   },
@@ -23216,7 +23216,7 @@
   {
    "id": "MCAH",
    "file": "MCAH.json",
-   "updated": "2026-12-02.205359",
+   "updated": "2026-12-03.7c51da",
    "name": "Mountain Crest Acquisition 6 Corp.",
    "subtitle": "Nasdaq"
   },
@@ -23265,7 +23265,7 @@
   {
    "id": "MCHP",
    "file": "MCHP.json",
-   "updated": "2026-12-03.12c70b",
+   "updated": "2026-12-03.fa34b9",
    "name": "Microchip Technology Incorporated",
    "subtitle": "Nasdaq"
   },
@@ -23398,7 +23398,7 @@
   {
    "id": "MDIA",
    "file": "MDIA.json",
-   "updated": "2026-12-03.db105a",
+   "updated": "2026-12-03.4a7dcd",
    "name": "Mediaco Holding Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23419,7 +23419,7 @@
   {
    "id": "MDRR",
    "file": "MDRR.json",
-   "updated": "2026-12-03.f03ade",
+   "updated": "2026-12-03.2c7f93",
    "name": "Medalist Diversified, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23454,7 +23454,7 @@
   {
    "id": "MDXH",
    "file": "MDXH.json",
-   "updated": "2026-12-02.eb948d",
+   "updated": "2026-12-03.bfcb70",
    "name": "MDxHealth SA",
    "subtitle": "Nasdaq"
   },
@@ -23496,7 +23496,7 @@
   {
    "id": "MEGL",
    "file": "MEGL.json",
-   "updated": "2026-12-03.7ebf6f",
+   "updated": "2026-12-03.7ed58c",
    "name": "Magic Empire Global Limited",
    "subtitle": "Nasdaq"
   },
@@ -23531,7 +23531,7 @@
   {
    "id": "MERC",
    "file": "MERC.json",
-   "updated": "2026-12-02.34283c",
+   "updated": "2026-12-03.54f6c8",
    "name": "Mercer International Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23825,7 +23825,7 @@
   {
    "id": "MIAC",
    "file": "MIAC.json",
-   "updated": "2026-12-02.d7952a",
+   "updated": "2026-12-03.51a7fc",
    "name": "Meridian3 Industrials Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -23881,7 +23881,7 @@
   {
    "id": "MIRA",
    "file": "MIRA.json",
-   "updated": "2026-12-03.b28908",
+   "updated": "2026-12-03.082c75",
    "name": "MIRA Pharmaceuticals, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23895,7 +23895,7 @@
   {
    "id": "MIST",
    "file": "MIST.json",
-   "updated": "2026-12-03.f3d236",
+   "updated": "2026-12-03.d869d9",
    "name": "Milestone Pharmaceuticals Inc.",
    "subtitle": "Nasdaq"
   },
@@ -23986,14 +23986,14 @@
   {
    "id": "MKZR",
    "file": "MKZR.json",
-   "updated": "2026-12-03.02686f",
+   "updated": "2026-12-03.145312",
    "name": "MacKenzie Realty Capital, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "MLAA",
    "file": "MLAA.json",
-   "updated": "2026-12-02.fe6be7",
+   "updated": "2026-12-03.3b78cf",
    "name": "Mountain Lake Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -24007,7 +24007,7 @@
   {
    "id": "MLCI",
    "file": "MLCI.json",
-   "updated": "2026-12-03.eb4bf1",
+   "updated": "2026-12-03.5d4fef",
    "name": "Mount Logan Capital Inc.",
    "subtitle": "Nasdaq"
   },
@@ -24063,7 +24063,7 @@
   {
    "id": "MLPB",
    "file": "MLPB.json",
-   "updated": "2026-12-03.f9da65",
+   "updated": "2026-12-03.f73a21",
    "name": "ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",
    "subtitle": "NYSE Arca"
   },
@@ -24077,7 +24077,7 @@
   {
    "id": "MLSS",
    "file": "MLSS.json",
-   "updated": "2026-12-03.d02c6f",
+   "updated": "2026-12-03.40b2ea",
    "name": "Milestone Scientific, Inc.",
    "subtitle": "NYSE American"
   },
@@ -24252,7 +24252,7 @@
   {
    "id": "MNTK",
    "file": "MNTK.json",
-   "updated": "2026-12-03.9fa7a2",
+   "updated": "2026-12-03.bb5c13",
    "name": "Montauk Renewables, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -24329,7 +24329,7 @@
   {
    "id": "MOG-B",
    "file": "MOG-B.json",
-   "updated": "2026-12-02.717d12",
+   "updated": "2026-12-03.31c236",
    "name": "Moog Inc.",
    "subtitle": "NYSE"
   },
@@ -24518,7 +24518,7 @@
   {
    "id": "MREO",
    "file": "MREO.json",
-   "updated": "2026-12-03.0d0cd2",
+   "updated": "2026-12-03.2a6496",
    "name": "Mereo BioPharma Group plc",
    "subtitle": "Nasdaq"
   },
@@ -24539,14 +24539,14 @@
   {
    "id": "MRLN",
    "file": "MRLN.json",
-   "updated": "2026-12-03.94e517",
+   "updated": "2026-12-03.68c281",
    "name": "Merlin, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "MRM",
    "file": "MRM.json",
-   "updated": "2026-12-03.3fc757",
+   "updated": "2026-12-03.430174",
    "name": "MEDIROM Healthcare Technologies Inc.",
    "subtitle": "Nasdaq"
   },
@@ -24560,7 +24560,7 @@
   {
    "id": "MRNO",
    "file": "MRNO.json",
-   "updated": "2026-12-03.4abf45",
+   "updated": "2026-12-03.816609",
    "name": "Murano Global Investments PLC",
    "subtitle": "Nasdaq"
   },
@@ -24700,14 +24700,14 @@
   {
    "id": "MSGS",
    "file": "MSGS.json",
-   "updated": "2026-12-02.494689",
+   "updated": "2026-12-03.290e79",
    "name": "Madison Square Garden Sports Corp.",
    "subtitle": "NYSE"
   },
   {
    "id": "MSGY",
    "file": "MSGY.json",
-   "updated": "2026-12-02.fd4b83",
+   "updated": "2026-12-03.5fd66c",
    "name": "Masonglory Limited",
    "subtitle": "Nasdaq"
   },
@@ -24742,7 +24742,7 @@
   {
    "id": "MSN",
    "file": "MSN.json",
-   "updated": "2026-12-03.14e280",
+   "updated": "2026-12-03.91af7e",
    "name": "Emerson Radio Corporation",
    "subtitle": "NYSE American"
   },
@@ -24784,7 +24784,7 @@
   {
    "id": "MTAL",
    "file": "MTAL.json",
-   "updated": "2026-12-03.34f04e",
+   "updated": "2026-12-03.a5c9b4",
    "name": "Metals Acquisition Corp. II",
    "subtitle": "NYSE"
   },
@@ -24826,7 +24826,7 @@
   {
    "id": "MTEK",
    "file": "MTEK.json",
-   "updated": "2026-12-03.449bac",
+   "updated": "2026-12-03.0a6cd7",
    "name": "Maris-Tech Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -24889,7 +24889,7 @@
   {
    "id": "MTR",
    "file": "MTR.json",
-   "updated": "2026-12-03.e014b6",
+   "updated": "2026-12-03.988ccb",
    "name": "Mesa Royalty Trust",
    "subtitle": "NYSE"
   },
@@ -25029,7 +25029,7 @@
   {
    "id": "MVST",
    "file": "MVST.json",
-   "updated": "2026-12-03.6d38ae",
+   "updated": "2026-12-03.b3ac69",
    "name": "Microvast Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -25050,7 +25050,7 @@
   {
    "id": "MWG",
    "file": "MWG.json",
-   "updated": "2026-12-03.9e95a3",
+   "updated": "2026-12-03.d80087",
    "name": "Multi Ways Holdings Limited",
    "subtitle": "NYSE American"
   },
@@ -25078,7 +25078,7 @@
   {
    "id": "MXC",
    "file": "MXC.json",
-   "updated": "2026-12-03.5cb939",
+   "updated": "2026-12-03.21952f",
    "name": "Mexco Energy Corporation",
    "subtitle": "NYSE American"
   },
@@ -25155,7 +25155,7 @@
   {
    "id": "MYO",
    "file": "MYO.json",
-   "updated": "2026-12-03.672120",
+   "updated": "2026-12-03.e77316",
    "name": "Myomo Inc.",
    "subtitle": "NYSE American"
   },
@@ -25169,14 +25169,14 @@
   {
    "id": "MYRG",
    "file": "MYRG.json",
-   "updated": "2026-12-03.db357d",
+   "updated": "2026-12-03.a263f4",
    "name": "MYR Group, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "MYSE",
    "file": "MYSE.json",
-   "updated": "2026-12-03.0712e1",
+   "updated": "2026-12-03.869d94",
    "name": "Myseum.AI, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -25253,14 +25253,14 @@
   {
    "id": "NAII",
    "file": "NAII.json",
-   "updated": "2026-12-03.9df28a",
+   "updated": "2026-12-03.edf956",
    "name": "Natural Alternatives International, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "NAK",
    "file": "NAK.json",
-   "updated": "2026-12-03.e7cc85",
+   "updated": "2026-12-03.ba3c8c",
    "name": "Northern Dynasty Minerals, Ltd.",
    "subtitle": "NYSE American"
   },
@@ -25281,7 +25281,7 @@
   {
    "id": "NAMM",
    "file": "NAMM.json",
-   "updated": "2026-12-03.a662de",
+   "updated": "2026-12-03.e847ce",
    "name": "Namib Minerals",
    "subtitle": "Nasdaq"
   },
@@ -25358,7 +25358,7 @@
   {
    "id": "NAZ",
    "file": "NAZ.json",
-   "updated": "2026-12-03.66da2d",
+   "updated": "2026-12-03.4a4526",
    "name": "Nuveen Arizona Quality Municipal Income Fund",
    "subtitle": "NYSE"
   },
@@ -25533,7 +25533,7 @@
   {
    "id": "NCO",
    "file": "NCO.json",
-   "updated": "2026-12-02.4fb59b",
+   "updated": "2026-12-03.e20ed4",
    "name": "Southern Cross Acquisition I Corp.",
    "subtitle": "Nasdaq"
   },
@@ -25673,7 +25673,7 @@
   {
    "id": "NEON",
    "file": "NEON.json",
-   "updated": "2026-12-03.43af2d",
+   "updated": "2026-12-03.6eee0d",
    "name": "Neonode Inc.",
    "subtitle": "Nasdaq"
   },
@@ -25750,7 +25750,7 @@
   {
    "id": "NEXM",
    "file": "NEXM.json",
-   "updated": "2026-12-03.ebcf45",
+   "updated": "2026-12-03.81e329",
    "name": "NexMetals Mining Corp.",
    "subtitle": "Nasdaq"
   },
@@ -25876,7 +25876,7 @@
   {
    "id": "NHIV",
    "file": "NHIV.json",
-   "updated": "2026-12-02.377b20",
+   "updated": "2026-12-03.6a47a5",
    "name": "NewHold Investment Corp IV",
    "subtitle": "Nasdaq"
   },
@@ -25897,7 +25897,7 @@
   {
    "id": "NHTC",
    "file": "NHTC.json",
-   "updated": "2026-12-03.06f8e8",
+   "updated": "2026-12-03.c329a9",
    "name": "Natural Health Trends Corp.",
    "subtitle": "Nasdaq"
   },
@@ -25925,7 +25925,7 @@
   {
    "id": "NICM",
    "file": "NICM.json",
-   "updated": "2026-12-03.ef0a8e",
+   "updated": "2026-12-03.dd5b4f",
    "name": "Nicola Mining Inc.",
    "subtitle": "Nasdaq"
   },
@@ -25988,7 +25988,7 @@
   {
    "id": "NIVF",
    "file": "NIVF.json",
-   "updated": "2026-12-03.998b07",
+   "updated": "2026-12-03.777219",
    "name": "NewGenIvf Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -26107,7 +26107,7 @@
   {
    "id": "NMG",
    "file": "NMG.json",
-   "updated": "2026-12-03.551904",
+   "updated": "2026-12-03.140c32",
    "name": "Nouveau Monde Graphite Inc. Common Shares",
    "subtitle": "NYSE"
   },
@@ -26149,7 +26149,7 @@
   {
    "id": "NMRA",
    "file": "NMRA.json",
-   "updated": "2026-12-03.96fa83",
+   "updated": "2026-12-03.d5bc2c",
    "name": "Neumora Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -26240,7 +26240,7 @@
   {
    "id": "NNOX",
    "file": "NNOX.json",
-   "updated": "2026-12-03.f79429",
+   "updated": "2026-12-03.585956",
    "name": "NANO-X IMAGING LTD",
    "subtitle": "Nasdaq"
   },
@@ -26289,7 +26289,7 @@
   {
    "id": "NOEM",
    "file": "NOEM.json",
-   "updated": "2026-12-02.4c78d7",
+   "updated": "2026-12-03.71a405",
    "name": "CO2 Energy Transition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -26415,7 +26415,7 @@
   {
    "id": "NPWR",
    "file": "NPWR.json",
-   "updated": "2026-12-03.3efcf5",
+   "updated": "2026-12-03.48456b",
    "name": "NET Power Inc.",
    "subtitle": "NYSE"
   },
@@ -26611,7 +26611,7 @@
   {
    "id": "NTCL",
    "file": "NTCL.json",
-   "updated": "2026-12-03.6491d3",
+   "updated": "2026-11-19.137f1e",
    "name": "NETCLASS TECHNOLOGY INC",
    "subtitle": "Nasdaq"
   },
@@ -26765,7 +26765,7 @@
   {
    "id": "NUR",
    "file": "NUR.json",
-   "updated": "2026-12-03.41992b",
+   "updated": "2026-12-03.2fbcb6",
    "name": "Nuran Wireless Inc.",
    "subtitle": "Nasdaq"
   },
@@ -27185,7 +27185,7 @@
   {
    "id": "NYXH",
    "file": "NYXH.json",
-   "updated": "2026-12-03.098aac",
+   "updated": "2026-12-03.4d4e17",
    "name": "Nyxoah SA",
    "subtitle": "Nasdaq"
   },
@@ -27213,7 +27213,7 @@
   {
    "id": "OACC",
    "file": "OACC.json",
-   "updated": "2026-12-02.425079",
+   "updated": "2026-12-03.c2ff53",
    "name": "Oaktree Acquisition Corp. III Life Sciences",
    "subtitle": "Nasdaq"
   },
@@ -27227,7 +27227,7 @@
   {
    "id": "OBAI",
    "file": "OBAI.json",
-   "updated": "2026-12-03.0c27ee",
+   "updated": "2026-12-03.9e973f",
    "name": "Our Bond, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -27318,14 +27318,14 @@
   {
    "id": "OCGN",
    "file": "OCGN.json",
-   "updated": "2026-12-03.dd8f6e",
+   "updated": "2026-12-03.c8c22d",
    "name": "Ocugen, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "OCLT",
    "file": "OCLT.json",
-   "updated": "2026-12-02.d0ca9d",
+   "updated": "2026-12-03.26822e",
    "name": "OceanLight Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -27465,7 +27465,7 @@
   {
    "id": "OGEN",
    "file": "OGEN.json",
-   "updated": "2026-12-03.db92a8",
+   "updated": "2026-12-03.387cec",
    "name": "Oragenics Inc.",
    "subtitle": "NYSE American"
   },
@@ -27479,7 +27479,7 @@
   {
    "id": "OGI",
    "file": "OGI.json",
-   "updated": "2026-12-03.ba4627",
+   "updated": "2026-12-03.c5a705",
    "name": "Organigram Global Inc.",
    "subtitle": "Nasdaq"
   },
@@ -27542,7 +27542,7 @@
   {
    "id": "OIM",
    "file": "OIM.json",
-   "updated": "2026-12-02.a7a47d",
+   "updated": "2026-12-03.1a302e",
    "name": "OneIM Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -27633,7 +27633,7 @@
   {
    "id": "OLOX",
    "file": "OLOX.json",
-   "updated": "2026-12-03.296e8f",
+   "updated": "2026-12-03.6dee9f",
    "name": "Olenox Industries Inc.",
    "subtitle": "Nasdaq"
   },
@@ -27752,7 +27752,7 @@
   {
    "id": "ONCY",
    "file": "ONCY.json",
-   "updated": "2026-12-03.06127b",
+   "updated": "2026-12-03.565fa4",
    "name": "Oncolytics Biotech Inc.",
    "subtitle": "Nasdaq"
   },
@@ -27773,7 +27773,7 @@
   {
    "id": "ONEN",
    "file": "ONEN.json",
-   "updated": "2026-12-03.2a60ab",
+   "updated": "2026-12-03.da96ce",
    "name": "ONE Nuclear Energy Inc.",
    "subtitle": "Nasdaq"
   },
@@ -27955,14 +27955,14 @@
   {
    "id": "OPTT",
    "file": "OPTT.json",
-   "updated": "2026-12-02.03a827",
+   "updated": "2026-12-03.2b959c",
    "name": "Ocean Power Technologies, Inc.",
    "subtitle": "NYSE American"
   },
   {
    "id": "OPTU",
    "file": "OPTU.json",
-   "updated": "2026-12-03.4bf8ab",
+   "updated": "2026-12-03.a9362f",
    "name": "Optimum Communications, Inc.",
    "subtitle": "NYSE"
   },
@@ -28004,7 +28004,7 @@
   {
    "id": "ORBS",
    "file": "ORBS.json",
-   "updated": "2026-12-03.92fbea",
+   "updated": "2026-12-03.d7c61c",
    "name": "Eightco Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -28025,7 +28025,7 @@
   {
    "id": "ORGO",
    "file": "ORGO.json",
-   "updated": "2026-12-03.a4a952",
+   "updated": "2026-12-03.545c9e",
    "name": "Organogenesis Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -28053,7 +28053,7 @@
   {
    "id": "ORIQ",
    "file": "ORIQ.json",
-   "updated": "2026-12-02.e43be9",
+   "updated": "2026-12-03.043496",
    "name": "Origin Investment Corp I",
    "subtitle": "Nasdaq"
   },
@@ -28158,7 +28158,7 @@
   {
    "id": "OST",
    "file": "OST.json",
-   "updated": "2026-12-02.67b143",
+   "updated": "2026-12-03.8d226e",
    "name": "Ostin Technology Group Co., Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -28186,7 +28186,7 @@
   {
    "id": "OTAI",
    "file": "OTAI.json",
-   "updated": "2026-12-03.6e60b1",
+   "updated": "2026-12-03.1bf5d4",
    "name": "Starlink AI Acquisition Corporation",
    "subtitle": "NYSE"
   },
@@ -28305,7 +28305,7 @@
   {
    "id": "OXBR",
    "file": "OXBR.json",
-   "updated": "2026-12-03.f6c41b",
+   "updated": "2026-12-03.0d7c6d",
    "name": "Oxbridge Re Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -28326,7 +28326,7 @@
   {
    "id": "OXSQ",
    "file": "OXSQ.json",
-   "updated": "2026-12-03.6246dd",
+   "updated": "2026-12-03.e946ca",
    "name": "Oxford Square Capital Corp.",
    "subtitle": "Nasdaq"
   },
@@ -28368,7 +28368,7 @@
   {
    "id": "PAAI",
    "file": "PAAI.json",
-   "updated": "2026-12-03.ee841b",
+   "updated": "2026-12-03.6bab8b",
    "name": "Paradium.AI, Inc.",
    "subtitle": "NYSE American"
   },
@@ -28396,7 +28396,7 @@
   {
    "id": "PACH",
    "file": "PACH.json",
-   "updated": "2026-12-02.948aad",
+   "updated": "2026-12-03.eda849",
    "name": "Pioneer Acquisition I Corp",
    "subtitle": "Nasdaq"
   },
@@ -28452,7 +28452,7 @@
   {
    "id": "PAII",
    "file": "PAII.json",
-   "updated": "2026-12-02.6e5b09",
+   "updated": "2026-12-03.968212",
    "name": "Pyrophyte Acquisition Corp. II",
    "subtitle": "NYSE"
   },
@@ -28508,7 +28508,7 @@
   {
    "id": "PAPL",
    "file": "PAPL.json",
-   "updated": "2026-12-02.1f4650",
+   "updated": "2026-12-03.fbecf1",
    "name": "Pineapple Financial Inc.",
    "subtitle": "NYSE American"
   },
@@ -28697,7 +28697,7 @@
   {
    "id": "PBK",
    "file": "PBK.json",
-   "updated": "2026-12-02.77958c",
+   "updated": "2026-12-03.2bf451",
    "name": "PowerBank Corporation",
    "subtitle": "Nasdaq"
   },
@@ -28739,7 +28739,7 @@
   {
    "id": "PC",
    "file": "PC.json",
-   "updated": "2026-12-02.c59598",
+   "updated": "2026-12-03.6ded13",
    "name": "Premium Catering (Holdings) Limited",
    "subtitle": "Nasdaq"
   },
@@ -28865,14 +28865,14 @@
   {
    "id": "PDC",
    "file": "PDC.json",
-   "updated": "2026-12-03.dc8709",
+   "updated": "2026-12-03.d5316f",
    "name": "Perpetuals.com Ltd",
    "subtitle": "Nasdaq"
   },
   {
    "id": "PDCC",
    "file": "PDCC.json",
-   "updated": "2026-12-03.d5e8a6",
+   "updated": "2026-12-03.a519a5",
    "name": "Pearl Diver Credit Company Inc.",
    "subtitle": "NYSE"
   },
@@ -28935,7 +28935,7 @@
   {
    "id": "PDSB",
    "file": "PDSB.json",
-   "updated": "2026-12-03.4a3011",
+   "updated": "2026-12-03.e656ba",
    "name": "PDS Biotechnology Corporation",
    "subtitle": "Nasdaq"
   },
@@ -28984,7 +28984,7 @@
   {
    "id": "PECE",
    "file": "PECE.json",
-   "updated": "2026-12-03.332bc0",
+   "updated": "2026-12-03.591377",
    "name": "Peace Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -29075,7 +29075,7 @@
   {
    "id": "PETS",
    "file": "PETS.json",
-   "updated": "2026-12-03.a53458",
+   "updated": "2026-12-03.31440e",
    "name": "PetMed Express, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -29236,7 +29236,7 @@
   {
    "id": "PGZ",
    "file": "PGZ.json",
-   "updated": "2026-12-03.4846ca",
+   "updated": "2026-12-03.0931f1",
    "name": "Principal Real Estate Income Fund Common Shares of Beneficial Interest",
    "subtitle": "NYSE"
   },
@@ -29460,7 +29460,7 @@
   {
    "id": "PLAG",
    "file": "PLAG.json",
-   "updated": "2026-12-03.c33545",
+   "updated": "2026-12-03.55bb49",
    "name": "Planet Green Holdings Corp.",
    "subtitle": "NYSE American"
   },
@@ -29495,14 +29495,14 @@
   {
    "id": "PLCE",
    "file": "PLCE.json",
-   "updated": "2026-12-02.a70c07",
+   "updated": "2026-12-03.a11ad9",
    "name": "Children's Place, Inc. (The)",
    "subtitle": "Nasdaq"
   },
   {
    "id": "PLCI",
    "file": "PLCI.json",
-   "updated": "2026-12-02.412eb3",
+   "updated": "2026-12-03.369fbc",
    "name": "Pelican Acquisition II Corporation",
    "subtitle": "Nasdaq"
   },
@@ -29565,7 +29565,7 @@
   {
    "id": "PLRX",
    "file": "PLRX.json",
-   "updated": "2026-12-03.04cdd9",
+   "updated": "2026-12-03.7c78ec",
    "name": "Pliant Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -29670,14 +29670,14 @@
   {
    "id": "PMA",
    "file": "PMA.json",
-   "updated": "2026-12-02.673ce8",
+   "updated": "2026-12-03.040312",
    "name": "PMA Graphene Technology Group Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "PMAX",
    "file": "PMAX.json",
-   "updated": "2026-12-03.831e26",
+   "updated": "2026-12-03.07f799",
    "name": "Powell Max Limited",
    "subtitle": "Nasdaq"
   },
@@ -29740,7 +29740,7 @@
   {
    "id": "PMTR",
    "file": "PMTR.json",
-   "updated": "2026-12-02.e2f0c3",
+   "updated": "2026-12-03.63f757",
    "name": "Perimeter Acquisition Corp. I",
    "subtitle": "Nasdaq"
   },
@@ -29768,14 +29768,14 @@
   {
    "id": "PNAQ",
    "file": "PNAQ.json",
-   "updated": "2026-12-02.727acd",
+   "updated": "2026-12-03.e19fa9",
    "name": "Pinnacle Acquisition Corporation",
    "subtitle": "NYSE"
   },
   {
    "id": "PNBK",
    "file": "PNBK.json",
-   "updated": "2026-12-03.aac9e4",
+   "updated": "2026-12-03.c8b11b",
    "name": "Patriot National Bancorp Inc.",
    "subtitle": "Nasdaq"
   },
@@ -29817,7 +29817,7 @@
   {
    "id": "PNRG",
    "file": "PNRG.json",
-   "updated": "2026-12-03.aa7ff3",
+   "updated": "2026-12-03.592832",
    "name": "PrimeEnergy Resources Corporation",
    "subtitle": "Nasdaq"
   },
@@ -29873,7 +29873,7 @@
   {
    "id": "POLA",
    "file": "POLA.json",
-   "updated": "2026-12-03.7d4b1b",
+   "updated": "2026-12-03.362473",
    "name": "Polar Power, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -30202,7 +30202,7 @@
   {
    "id": "PRPL",
    "file": "PRPL.json",
-   "updated": "2026-12-03.b56d0b",
+   "updated": "2026-12-03.815a15",
    "name": "Purple Innovation, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -30223,7 +30223,7 @@
   {
    "id": "PRSO",
    "file": "PRSO.json",
-   "updated": "2026-12-03.e412d2",
+   "updated": "2026-12-03.062ae8",
    "name": "Peraso Inc.",
    "subtitle": "Nasdaq"
   },
@@ -30412,7 +30412,7 @@
   {
    "id": "PTAC",
    "file": "PTAC.json",
-   "updated": "2026-12-02.10b0fc",
+   "updated": "2026-12-03.127e3d",
    "name": "Patriot Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -30566,7 +30566,7 @@
   {
    "id": "PWCM",
    "file": "PWCM.json",
-   "updated": "2026-12-03.0428f7",
+   "updated": "2026-12-03.39f29e",
    "name": "PowerCompute, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -30629,7 +30629,7 @@
   {
    "id": "PYT",
    "file": "PYT.json",
-   "updated": "2026-12-02.190dfd",
+   "updated": "2026-12-03.69980a",
    "name": "PPlus Tr GSC-2 Tr Ctf Fltg Rate",
    "subtitle": "NYSE"
   },
@@ -30664,7 +30664,7 @@
   {
    "id": "QADR",
    "file": "QADR.json",
-   "updated": "2026-12-02.785716",
+   "updated": "2026-12-03.b15231",
    "name": "QDRO Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -30678,7 +30678,7 @@
   {
    "id": "QCLS",
    "file": "QCLS.json",
-   "updated": "2026-12-03.30cfb0",
+   "updated": "2026-12-03.107b72",
    "name": "Q/C Technologies, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -30720,7 +30720,7 @@
   {
    "id": "QH",
    "file": "QH.json",
-   "updated": "2026-12-03.737982",
+   "updated": "2026-12-03.77d1d3",
    "name": "Quhuo Limited",
    "subtitle": "Nasdaq"
   },
@@ -30769,14 +30769,14 @@
   {
    "id": "QNME",
    "file": "QNME.json",
-   "updated": "2026-12-03.080e72",
+   "updated": "2026-12-03.a33300",
    "name": "Quanome Technologies, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "QNRX",
    "file": "QNRX.json",
-   "updated": "2026-12-03.e04357",
+   "updated": "2026-12-03.050257",
    "name": "Quoin Pharmaceuticals, Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -30853,7 +30853,7 @@
   {
    "id": "QTEX",
    "file": "QTEX.json",
-   "updated": "2026-12-03.93af00",
+   "updated": "2026-12-03.10d732",
    "name": "QTREX Quantum Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -30965,7 +30965,7 @@
   {
    "id": "RAC",
    "file": "RAC.json",
-   "updated": "2026-12-02.e4fc21",
+   "updated": "2026-12-03.86f92d",
    "name": "Rithm Acquisition Corp.",
    "subtitle": "NYSE"
   },
@@ -30993,7 +30993,7 @@
   {
    "id": "RADX",
    "file": "RADX.json",
-   "updated": "2026-12-03.c80c09",
+   "updated": "2026-12-03.bf45fe",
    "name": "Radiopharm Theranostics Limited",
    "subtitle": "Nasdaq"
   },
@@ -31007,7 +31007,7 @@
   {
    "id": "RAIN",
    "file": "RAIN.json",
-   "updated": "2026-12-03.8346fa",
+   "updated": "2026-12-03.b520f4",
    "name": "Rain Enhancement Technologies Holdco, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31042,7 +31042,7 @@
   {
    "id": "RANI",
    "file": "RANI.json",
-   "updated": "2026-12-03.147bf5",
+   "updated": "2026-12-03.bdf7e2",
    "name": "Rani Therapeutics Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31070,7 +31070,7 @@
   {
    "id": "RAYA",
    "file": "RAYA.json",
-   "updated": "2026-12-03.60fe47",
+   "updated": "2026-12-03.a82288",
    "name": "Erayak Power Solution Group Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31140,7 +31140,7 @@
   {
    "id": "RC",
    "file": "RC.json",
-   "updated": "2026-12-03.caf87b",
+   "updated": "2026-12-03.c5311d",
    "name": "Ready Capital Corporation",
    "subtitle": "NYSE"
   },
@@ -31168,7 +31168,7 @@
   {
    "id": "RCG",
    "file": "RCG.json",
-   "updated": "2026-12-03.3c09dc",
+   "updated": "2026-12-03.e31a21",
    "name": "RENN Fund, Inc",
    "subtitle": "NYSE American"
   },
@@ -31287,7 +31287,7 @@
   {
    "id": "RDIB",
    "file": "RDIB.json",
-   "updated": "2026-12-02.9a1410",
+   "updated": "2026-12-03.c95d87",
    "name": "Reading International Inc",
    "subtitle": "Nasdaq"
   },
@@ -31371,7 +31371,7 @@
   {
    "id": "REBN",
    "file": "REBN.json",
-   "updated": "2026-12-03.fba650",
+   "updated": "2026-12-03.ed6bb1",
    "name": "Reborn Coffee, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31406,7 +31406,7 @@
   {
    "id": "REFR",
    "file": "REFR.json",
-   "updated": "2026-12-03.fdec94",
+   "updated": "2026-12-03.936569",
    "name": "Research Frontiers Incorporated",
    "subtitle": "Nasdaq"
   },
@@ -31434,7 +31434,7 @@
   {
    "id": "REKR",
    "file": "REKR.json",
-   "updated": "2026-12-03.e0da48",
+   "updated": "2026-12-03.b712c8",
    "name": "Rekor Systems, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31469,7 +31469,7 @@
   {
    "id": "RENX",
    "file": "RENX.json",
-   "updated": "2026-12-03.e61c0a",
+   "updated": "2026-12-03.65b445",
    "name": "RenX Enterprises Corp.",
    "subtitle": "Nasdaq"
   },
@@ -31581,7 +31581,7 @@
   {
    "id": "RFL",
    "file": "RFL.json",
-   "updated": "2026-12-03.480e52",
+   "updated": "2026-12-03.dfee74",
    "name": "Rafael Holdings, Inc.",
    "subtitle": "NYSE"
   },
@@ -31735,7 +31735,7 @@
   {
    "id": "RIGL",
    "file": "RIGL.json",
-   "updated": "2026-12-03.dab352",
+   "updated": "2026-12-03.37ead6",
    "name": "Rigel Pharmaceuticals, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31749,7 +31749,7 @@
   {
    "id": "RIME",
    "file": "RIME.json",
-   "updated": "2026-12-03.de927f",
+   "updated": "2026-12-03.3838fa",
    "name": "Algorhythm Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31805,7 +31805,7 @@
   {
    "id": "RKDA",
    "file": "RKDA.json",
-   "updated": "2026-12-03.78927b",
+   "updated": "2026-12-03.d43f40",
    "name": "Arcadia Biosciences, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31826,7 +31826,7 @@
   {
    "id": "RKTO",
    "file": "RKTO.json",
-   "updated": "2026-12-03.2ebbfa",
+   "updated": "2026-12-03.eb3e15",
    "name": "Rocket One Inc.",
    "subtitle": "Nasdaq"
   },
@@ -31882,7 +31882,7 @@
   {
    "id": "RLYB",
    "file": "RLYB.json",
-   "updated": "2026-12-02.34fef9",
+   "updated": "2026-12-03.07255d",
    "name": "Rallybio Corporation",
    "subtitle": "Nasdaq"
   },
@@ -31910,7 +31910,7 @@
   {
    "id": "RMCF",
    "file": "RMCF.json",
-   "updated": "2026-12-03.8dd69a",
+   "updated": "2026-12-03.adbbb7",
    "name": "Rocky Mountain Chocolate Factory, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -32015,7 +32015,7 @@
   {
    "id": "RNAQ",
    "file": "RNAQ.json",
-   "updated": "2026-12-02.8eb34a",
+   "updated": "2026-12-03.510f7b",
    "name": "Rainier Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -32085,7 +32085,7 @@
   {
    "id": "RNXT",
    "file": "RNXT.json",
-   "updated": "2026-12-03.cc7769",
+   "updated": "2026-12-03.b20799",
    "name": "RenovoRx, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -32246,7 +32246,7 @@
   {
    "id": "RR",
    "file": "RR.json",
-   "updated": "2026-12-03.f9942a",
+   "updated": "2026-12-03.e14424",
    "name": "Richtech Robotics Inc.",
    "subtitle": "Nasdaq"
   },
@@ -32379,7 +32379,7 @@
   {
    "id": "RUBI",
    "file": "RUBI.json",
-   "updated": "2026-12-03.d5a13a",
+   "updated": "2026-12-03.b2e784",
    "name": "Rubico Inc.",
    "subtitle": "Nasdaq"
   },
@@ -32547,7 +32547,7 @@
   {
    "id": "RYDE",
    "file": "RYDE.json",
-   "updated": "2026-12-03.ecf164",
+   "updated": "2026-12-03.bff7a8",
    "name": "Ryde Group Ltd.",
    "subtitle": "NYSE American"
   },
@@ -32575,7 +32575,7 @@
   {
    "id": "RYOJ",
    "file": "RYOJ.json",
-   "updated": "2026-12-03.b707f2",
+   "updated": "2026-12-03.c78eb4",
    "name": "rYojbaba Co., Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -32596,7 +32596,7 @@
   {
    "id": "RZAI",
    "file": "RZAI.json",
-   "updated": "2026-12-03.597b72",
+   "updated": "2026-12-03.e8b840",
    "name": "Roze AI Inc.",
    "subtitle": "Nasdaq"
   },
@@ -32666,7 +32666,7 @@
   {
    "id": "SACH",
    "file": "SACH.json",
-   "updated": "2026-12-03.a74069",
+   "updated": "2026-12-03.617ada",
    "name": "Sachem Capital Corp. Common Shares",
    "subtitle": "NYSE American"
   },
@@ -32687,7 +32687,7 @@
   {
    "id": "SAFX",
    "file": "SAFX.json",
-   "updated": "2026-12-03.030ce9",
+   "updated": "2026-12-03.cad3f8",
    "name": "XCF Global, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -32764,7 +32764,7 @@
   {
    "id": "SAMO",
    "file": "SAMO.json",
-   "updated": "2026-12-02.af95c5",
+   "updated": "2026-12-03.b34112",
    "name": "Samos Energy Acquisition Corporation",
    "subtitle": "NYSE"
   },
@@ -32918,7 +32918,7 @@
   {
    "id": "SBRA",
    "file": "SBRA.json",
-   "updated": "2026-12-03.cbde2d",
+   "updated": "2026-12-03.d51ac9",
    "name": "Sabra Health Care REIT, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -33016,7 +33016,7 @@
   {
    "id": "SCKT",
    "file": "SCKT.json",
-   "updated": "2026-12-03.213498",
+   "updated": "2026-12-03.ce7701",
    "name": "Socket Mobile, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -33044,7 +33044,7 @@
   {
    "id": "SCNI",
    "file": "SCNI.json",
-   "updated": "2026-12-03.c87ad2",
+   "updated": "2026-11-18.b773a8",
    "name": "Scinai Immunotherapeutics Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -33065,7 +33065,7 @@
   {
    "id": "SCPQ",
    "file": "SCPQ.json",
-   "updated": "2026-12-02.26aa1c",
+   "updated": "2026-12-03.09e18d",
    "name": "Social Commerce Partners Corporation",
    "subtitle": "Nasdaq"
   },
@@ -33205,7 +33205,7 @@
   {
    "id": "SEED",
    "file": "SEED.json",
-   "updated": "2026-12-03.79ad66",
+   "updated": "2026-12-03.54f220",
    "name": "Origin Agritech Limited",
    "subtitle": "Nasdaq"
   },
@@ -33226,7 +33226,7 @@
   {
    "id": "SEGG",
    "file": "SEGG.json",
-   "updated": "2026-12-03.36296a",
+   "updated": "2026-12-03.68b4d9",
    "name": "Sports Entertainment Gaming Global Corporation",
    "subtitle": "Nasdaq"
   },
@@ -33303,7 +33303,7 @@
   {
    "id": "SES",
    "file": "SES.json",
-   "updated": "2026-12-03.54b510",
+   "updated": "2026-12-03.47180e",
    "name": "SES AI Corporation",
    "subtitle": "NYSE"
   },
@@ -33401,7 +33401,7 @@
   {
    "id": "SFWL",
    "file": "SFWL.json",
-   "updated": "2026-12-03.a102ec",
+   "updated": "2026-12-03.fbd724",
    "name": "Shengfeng Development Limited",
    "subtitle": "Nasdaq"
   },
@@ -33548,7 +33548,7 @@
   {
    "id": "SHFS",
    "file": "SHFS.json",
-   "updated": "2026-12-03.979da2",
+   "updated": "2026-12-03.2fc074",
    "name": "SHF Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -33618,7 +33618,7 @@
   {
    "id": "SHOT",
    "file": "SHOT.json",
-   "updated": "2026-12-02.3782f8",
+   "updated": "2026-12-03.9e0455",
    "name": "RMG ML Sports Holdings",
    "subtitle": "Nasdaq"
   },
@@ -33653,7 +33653,7 @@
   {
    "id": "SID",
    "file": "SID.json",
-   "updated": "2026-12-03.a32f28",
+   "updated": "2026-12-03.153036",
    "name": "Companhia Siderurgica Nacional S.A.",
    "subtitle": "NYSE"
   },
@@ -33730,14 +33730,14 @@
   {
    "id": "SIM",
    "file": "SIM.json",
-   "updated": "2026-12-02.b42bfb",
+   "updated": "2026-12-03.99bc56",
    "name": "Grupo Simec, S.A.B. de C.V. American Depositary Shares",
    "subtitle": "NYSE American"
   },
   {
    "id": "SIMA",
    "file": "SIMA.json",
-   "updated": "2026-12-02.30b3d8",
+   "updated": "2026-12-03.94f380",
    "name": "SIM Acquisition Corp. I",
    "subtitle": "Nasdaq"
   },
@@ -33989,7 +33989,7 @@
   {
    "id": "SLGB",
    "file": "SLGB.json",
-   "updated": "2026-12-03.325081",
+   "updated": "2026-12-03.52cde0",
    "name": "Smart Logistics Global Limited",
    "subtitle": "Nasdaq"
   },
@@ -34038,21 +34038,21 @@
   {
    "id": "SLND",
    "file": "SLND.json",
-   "updated": "2026-12-03.08fdb5",
+   "updated": "2026-12-03.6c0873",
    "name": "Southland Holdings, Inc.",
    "subtitle": "NYSE American"
   },
   {
    "id": "SLNG",
    "file": "SLNG.json",
-   "updated": "2026-12-03.e7d53f",
+   "updated": "2026-12-03.6c7dd3",
    "name": "Stabilis Solutions, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "SLNH",
    "file": "SLNH.json",
-   "updated": "2026-12-03.a42b6f",
+   "updated": "2026-12-03.f1071a",
    "name": "Soluna Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34185,7 +34185,7 @@
   {
    "id": "SMJF",
    "file": "SMJF.json",
-   "updated": "2026-12-03.9506a9",
+   "updated": "2026-12-03.8cdcf3",
    "name": "SMJ International Holdings Inc.",
    "subtitle": "NYSE American"
   },
@@ -34318,7 +34318,7 @@
   {
    "id": "SNDK",
    "file": "SNDK.json",
-   "updated": "2026-12-03.f46543",
+   "updated": "2026-11-19.3cb1c9",
    "name": "Sandisk Corporation",
    "subtitle": "Nasdaq"
   },
@@ -34346,7 +34346,7 @@
   {
    "id": "SNES",
    "file": "SNES.json",
-   "updated": "2026-12-03.c23c19",
+   "updated": "2026-12-03.9bea21",
    "name": "SenesTech, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34367,7 +34367,7 @@
   {
    "id": "SNGX",
    "file": "SNGX.json",
-   "updated": "2026-12-03.2aeb83",
+   "updated": "2026-12-03.e84903",
    "name": "Soligenix, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34381,7 +34381,7 @@
   {
    "id": "SNOA",
    "file": "SNOA.json",
-   "updated": "2026-12-03.0aba3c",
+   "updated": "2026-12-03.ead76c",
    "name": "Sonoma Pharmaceuticals, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34402,7 +34402,7 @@
   {
    "id": "SNSC",
    "file": "SNSC.json",
-   "updated": "2026-12-03.670ea6",
+   "updated": "2026-12-03.26c34b",
    "name": "SunScout Holding Limited",
    "subtitle": "NYSE American"
   },
@@ -34472,14 +34472,14 @@
   {
    "id": "SOC",
    "file": "SOC.json",
-   "updated": "2026-12-03.e02b8a",
+   "updated": "2026-12-03.b02780",
    "name": "Sable Offshore Corp.",
    "subtitle": "NYSE"
   },
   {
    "id": "SOCA",
    "file": "SOCA.json",
-   "updated": "2026-12-02.d0821e",
+   "updated": "2026-12-03.bc5e86",
    "name": "Solarius Capital Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -34500,7 +34500,7 @@
   {
    "id": "SOHU",
    "file": "SOHU.json",
-   "updated": "2026-12-03.716b88",
+   "updated": "2026-12-03.10fc7e",
    "name": "Sohu.com Limited",
    "subtitle": "Nasdaq"
   },
@@ -34577,14 +34577,14 @@
   {
    "id": "SOS",
    "file": "SOS.json",
-   "updated": "2026-12-03.600d9f",
+   "updated": "2026-11-18.86e87d",
    "name": "SOS Limited",
    "subtitle": "NYSE"
   },
   {
    "id": "SOTK",
    "file": "SOTK.json",
-   "updated": "2026-12-03.d83a4f",
+   "updated": "2026-12-03.01ce5d",
    "name": "Sono-Tek Corporation",
    "subtitle": "Nasdaq"
   },
@@ -34759,7 +34759,7 @@
   {
    "id": "SPRO",
    "file": "SPRO.json",
-   "updated": "2026-12-03.45a7d9",
+   "updated": "2026-12-03.4ad7a6",
    "name": "Spero Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34829,7 +34829,7 @@
   {
    "id": "SQFT",
    "file": "SQFT.json",
-   "updated": "2026-12-03.b517d2",
+   "updated": "2026-12-03.289779",
    "name": "Presidio Property Trust, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34843,7 +34843,7 @@
   {
    "id": "SQNS",
    "file": "SQNS.json",
-   "updated": "2026-12-03.ef9a49",
+   "updated": "2026-12-03.a22e05",
    "name": "Sequans Communications S.A. American Depositary Shares (each representing one hu",
    "subtitle": "NYSE"
   },
@@ -34885,7 +34885,7 @@
   {
    "id": "SRFM",
    "file": "SRFM.json",
-   "updated": "2026-12-03.f869a9",
+   "updated": "2026-12-03.d7c740",
    "name": "Surf Air Mobility Inc.",
    "subtitle": "NYSE"
   },
@@ -34906,7 +34906,7 @@
   {
    "id": "SRL",
    "file": "SRL.json",
-   "updated": "2026-12-03.97372a",
+   "updated": "2026-12-03.048f4b",
    "name": "Scully Royalty Ltd.",
    "subtitle": "NYSE"
   },
@@ -34969,7 +34969,7 @@
   {
    "id": "SSAC",
    "file": "SSAC.json",
-   "updated": "2026-12-03.124f74",
+   "updated": "2026-12-03.7765a2",
    "name": "SPACSphere Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -34997,7 +34997,7 @@
   {
    "id": "SSEA",
    "file": "SSEA.json",
-   "updated": "2026-12-02.384fae",
+   "updated": "2026-12-03.2efd30",
    "name": "Starry Sea Acquisition Corp",
    "subtitle": "Nasdaq"
   },
@@ -35158,7 +35158,7 @@
   {
    "id": "STEX",
    "file": "STEX.json",
-   "updated": "2026-12-03.4357f5",
+   "updated": "2026-12-03.81f48c",
    "name": "Streamex Corp.",
    "subtitle": "Nasdaq"
   },
@@ -35214,7 +35214,7 @@
   {
    "id": "STKE",
    "file": "STKE.json",
-   "updated": "2026-12-03.915c9b",
+   "updated": "2026-12-03.5d97a7",
    "name": "Sol Strategies Inc.",
    "subtitle": "Nasdaq"
   },
@@ -35417,7 +35417,7 @@
   {
    "id": "SUIG",
    "file": "SUIG.json",
-   "updated": "2026-12-03.89c55b",
+   "updated": "2026-12-03.73fb2c",
    "name": "Sui Group Holdings Limited",
    "subtitle": "Nasdaq"
   },
@@ -35431,7 +35431,7 @@
   {
    "id": "SUMA",
    "file": "SUMA.json",
-   "updated": "2026-12-02.890ab0",
+   "updated": "2026-12-03.47db63",
    "name": "SUMA Acquisition Corporation",
    "subtitle": "Nasdaq"
   },
@@ -35480,7 +35480,7 @@
   {
    "id": "SURG",
    "file": "SURG.json",
-   "updated": "2026-12-03.164a52",
+   "updated": "2026-12-03.c28676",
    "name": "SurgePays, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -35529,7 +35529,7 @@
   {
    "id": "SVIV",
    "file": "SVIV.json",
-   "updated": "2026-12-03.e990e6",
+   "updated": "2026-12-03.74eade",
    "name": "Spring Valley Acquisition Corp. IV",
    "subtitle": "Nasdaq"
   },
@@ -35550,7 +35550,7 @@
   {
    "id": "SVRE",
    "file": "SVRE.json",
-   "updated": "2026-12-03.bd8250",
+   "updated": "2026-12-03.1d18e2",
    "name": "SaverOne 2014 Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -35725,7 +35725,7 @@
   {
    "id": "SYNX",
    "file": "SYNX.json",
-   "updated": "2026-12-03.9ef31c",
+   "updated": "2026-12-03.c23637",
    "name": "Silynxcom Ltd.",
    "subtitle": "NYSE American"
   },
@@ -35753,7 +35753,7 @@
   {
    "id": "SZZL",
    "file": "SZZL.json",
-   "updated": "2026-12-02.31bc89",
+   "updated": "2026-12-03.b5338d",
    "name": "Sizzle Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -35823,7 +35823,7 @@
   {
    "id": "TAOP",
    "file": "TAOP.json",
-   "updated": "2026-12-03.35a32f",
+   "updated": "2026-12-03.cff765",
    "name": "Taoping Inc.",
    "subtitle": "Nasdaq"
   },
@@ -35844,7 +35844,7 @@
   {
    "id": "TAP-A",
    "file": "TAP-A.json",
-   "updated": "2026-12-02.0195f0",
+   "updated": "2026-12-03.ae2f22",
    "name": "Molson Coors Beverage Company",
    "subtitle": "NYSE"
   },
@@ -35879,7 +35879,7 @@
   {
    "id": "TAVI",
    "file": "TAVI.json",
-   "updated": "2026-12-02.7bfea2",
+   "updated": "2026-12-03.7b7bd3",
    "name": "Tavia Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -35914,7 +35914,7 @@
   {
    "id": "TBCV",
    "file": "TBCV.json",
-   "updated": "2026-12-02.cdd7d2",
+   "updated": "2026-12-03.a286a5",
    "name": "Thunder Bridge Capital Partners V, Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -35949,7 +35949,7 @@
   {
    "id": "TC",
    "file": "TC.json",
-   "updated": "2026-12-03.116cb1",
+   "updated": "2026-12-03.e8bb35",
    "name": "Token Cat Limited",
    "subtitle": "Nasdaq"
   },
@@ -35984,7 +35984,7 @@
   {
    "id": "TCGX",
    "file": "TCGX.json",
-   "updated": "2026-12-03.ecb70b",
+   "updated": "2026-12-03.bc5ddd",
    "name": "TCGX Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -36040,7 +36040,7 @@
   {
    "id": "TCXB",
    "file": "TCXB.json",
-   "updated": "2026-12-02.239947",
+   "updated": "2026-12-03.306284",
    "name": "TCGX Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -36152,14 +36152,14 @@
   {
    "id": "TEAD",
    "file": "TEAD.json",
-   "updated": "2026-12-03.8653fb",
+   "updated": "2026-12-03.535a0f",
    "name": "Teads Holding Co.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "TEAM",
    "file": "TEAM.json",
-   "updated": "2026-12-03.720097",
+   "updated": "2026-12-02.5ec6c7",
    "name": "Atlassian Corporation",
    "subtitle": "Nasdaq"
   },
@@ -36208,7 +36208,7 @@
   {
    "id": "TELO",
    "file": "TELO.json",
-   "updated": "2026-12-03.e524bd",
+   "updated": "2026-12-03.9345bc",
    "name": "Telomir Pharmaceuticals, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -36460,7 +36460,7 @@
   {
    "id": "THRY",
    "file": "THRY.json",
-   "updated": "2026-12-03.1294f9",
+   "updated": "2026-12-03.169234",
    "name": "Thryv Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -36544,7 +36544,7 @@
   {
    "id": "TJGC",
    "file": "TJGC.json",
-   "updated": "2026-12-02.13e27e",
+   "updated": "2026-12-03.ea820c",
    "name": "TJGC Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -36572,7 +36572,7 @@
   {
    "id": "TKLF",
    "file": "TKLF.json",
-   "updated": "2026-12-02.77fc1b",
+   "updated": "2026-12-03.213e7f",
    "name": "Tokyo Lifestyle Co., Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -36600,7 +36600,7 @@
   {
    "id": "TLAC",
    "file": "TLAC.json",
-   "updated": "2026-12-02.df1363",
+   "updated": "2026-12-03.e3f4dc",
    "name": "Three Lions Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -36635,14 +36635,14 @@
   {
    "id": "TLNC",
    "file": "TLNC.json",
-   "updated": "2026-12-02.17ee20",
+   "updated": "2026-12-03.7634b4",
    "name": "Talon Capital Corp.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "TLPH",
    "file": "TLPH.json",
-   "updated": "2026-12-03.d716f2",
+   "updated": "2026-12-03.a43686",
    "name": "Talphera, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -36719,7 +36719,7 @@
   {
    "id": "TMDE",
    "file": "TMDE.json",
-   "updated": "2026-12-03.297d42",
+   "updated": "2026-12-03.d1750a",
    "name": "TMD Energy Limited",
    "subtitle": "NYSE American"
   },
@@ -36768,7 +36768,7 @@
   {
    "id": "TMTS",
    "file": "TMTS.json",
-   "updated": "2026-12-02.bf58ba",
+   "updated": "2026-12-03.db0919",
    "name": "Spartacus Acquisition Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -36845,7 +36845,7 @@
   {
    "id": "TNYA",
    "file": "TNYA.json",
-   "updated": "2026-12-03.6ea31a",
+   "updated": "2026-12-03.47bb5b",
    "name": "Tenaya Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -36866,7 +36866,7 @@
   {
    "id": "TONT",
    "file": "TONT.json",
-   "updated": "2026-12-03.8211d7",
+   "updated": "2026-12-03.8a7e3a",
    "name": "Graf Global Corp.",
    "subtitle": "NYSE American"
   },
@@ -36880,7 +36880,7 @@
   {
    "id": "TOON",
    "file": "TOON.json",
-   "updated": "2026-12-03.0e7e94",
+   "updated": "2026-12-03.416f2a",
    "name": "Kartoon Studios, Inc.",
    "subtitle": "NYSE American"
   },
@@ -36894,7 +36894,7 @@
   {
    "id": "TOPP",
    "file": "TOPP.json",
-   "updated": "2026-12-03.c62745",
+   "updated": "2026-12-03.75c49d",
    "name": "Toppoint Holdings Inc.",
    "subtitle": "NYSE American"
   },
@@ -36950,7 +36950,7 @@
   {
    "id": "TP",
    "file": "TP.json",
-   "updated": "2026-12-03.653447",
+   "updated": "2026-12-03.ca8e80",
    "name": "Ticketplus Ltd.",
    "subtitle": "NYSE American"
   },
@@ -37041,7 +37041,7 @@
   {
    "id": "TRAW",
    "file": "TRAW.json",
-   "updated": "2026-12-03.3c8806",
+   "updated": "2026-12-03.2b161c",
    "name": "Traws Pharma, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -37104,7 +37104,7 @@
   {
    "id": "TRGS",
    "file": "TRGS.json",
-   "updated": "2026-12-02.e60c89",
+   "updated": "2026-12-03.b4e42e",
    "name": "TRG Latin America Acquisitions Corp.",
    "subtitle": "Nasdaq"
   },
@@ -37181,7 +37181,7 @@
   {
    "id": "TRNR",
    "file": "TRNR.json",
-   "updated": "2026-12-03.2ac337",
+   "updated": "2026-12-03.09a765",
    "name": "Interactive Strength Inc.",
    "subtitle": "Nasdaq"
   },
@@ -37237,7 +37237,7 @@
   {
    "id": "TRSG",
    "file": "TRSG.json",
-   "updated": "2026-12-03.945138",
+   "updated": "2026-12-03.71b73c",
    "name": "Tungray Technologies Inc",
    "subtitle": "Nasdaq"
   },
@@ -37307,7 +37307,7 @@
   {
    "id": "TRX",
    "file": "TRX.json",
-   "updated": "2026-12-03.b20da1",
+   "updated": "2026-12-03.d99ae0",
    "name": "TRX Gold Corporation",
    "subtitle": "NYSE American"
   },
@@ -37510,7 +37510,7 @@
   {
    "id": "TURB",
    "file": "TURB.json",
-   "updated": "2026-12-03.c910c6",
+   "updated": "2026-12-03.d15027",
    "name": "Turbo Energy, S.A.",
    "subtitle": "Nasdaq"
   },
@@ -37538,21 +37538,21 @@
   {
    "id": "TVA",
    "file": "TVA.json",
-   "updated": "2026-12-03.850d2d",
+   "updated": "2026-12-03.bef516",
    "name": "Texas Ventures Acquisition III Corp",
    "subtitle": "Nasdaq"
   },
   {
    "id": "TVAI",
    "file": "TVAI.json",
-   "updated": "2026-12-02.727cde",
+   "updated": "2026-12-03.b2afdf",
    "name": "Thayer Ventures Acquisition Corporation II",
    "subtitle": "Nasdaq"
   },
   {
    "id": "TVC",
    "file": "TVC.json",
-   "updated": "2026-12-03.d209ec",
+   "updated": "2026-12-03.8b899c",
    "name": "Tennessee Valley Authority",
    "subtitle": "NYSE"
   },
@@ -37573,7 +37573,7 @@
   {
    "id": "TVIV",
    "file": "TVIV.json",
-   "updated": "2026-12-02.019840",
+   "updated": "2026-12-03.b36915",
    "name": "Texas Ventures Acquisition IV Corp",
    "subtitle": "Nasdaq"
   },
@@ -37727,7 +37727,7 @@
   {
    "id": "TYGO",
    "file": "TYGO.json",
-   "updated": "2026-12-03.245470",
+   "updated": "2026-12-03.85770a",
    "name": "Tigo Energy, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -37776,7 +37776,7 @@
   {
    "id": "UAC",
    "file": "UAC.json",
-   "updated": "2026-12-03.bf4d6e",
+   "updated": "2026-12-03.8894c1",
    "name": "United Acquisition Corp. I",
    "subtitle": "NYSE American"
   },
@@ -37797,7 +37797,7 @@
   {
    "id": "UAVS",
    "file": "UAVS.json",
-   "updated": "2026-12-03.bb27cd",
+   "updated": "2026-12-03.74fa46",
    "name": "AgEagle Aerial Systems, Inc.",
    "subtitle": "NYSE American"
   },
@@ -37846,21 +37846,21 @@
   {
    "id": "UCFI",
    "file": "UCFI.json",
-   "updated": "2026-12-02.ce5762",
+   "updated": "2026-12-03.fd3ac0",
    "name": "CN Healthy Food Tech Group Corp.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "UCIB",
    "file": "UCIB.json",
-   "updated": "2026-12-02.58ce29",
+   "updated": "2026-12-03.c8aa1f",
    "name": "ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN S",
    "subtitle": "NYSE Arca"
   },
   {
    "id": "UCL",
    "file": "UCL.json",
-   "updated": "2026-12-03.9bb427",
+   "updated": "2026-12-03.3a911a",
    "name": "uCloudlink Group Inc.",
    "subtitle": "Nasdaq"
   },
@@ -38000,7 +38000,7 @@
   {
    "id": "UK",
    "file": "UK.json",
-   "updated": "2026-12-03.421b9a",
+   "updated": "2026-12-03.141e75",
    "name": "Ucommune International Ltd",
    "subtitle": "Nasdaq"
   },
@@ -38224,7 +38224,7 @@
   {
    "id": "URG",
    "file": "URG.json",
-   "updated": "2026-12-03.4d4dba",
+   "updated": "2026-12-03.b4329e",
    "name": "Ur Energy Inc Common Shares (Canada)",
    "subtitle": "NYSE American"
   },
@@ -38287,7 +38287,7 @@
   {
    "id": "USBC",
    "file": "USBC.json",
-   "updated": "2026-12-03.0e4271",
+   "updated": "2026-12-03.37b872",
    "name": "USBC, Inc.",
    "subtitle": "NYSE American"
   },
@@ -38455,7 +38455,7 @@
   {
    "id": "UYSC",
    "file": "UYSC.json",
-   "updated": "2026-12-02.f39980",
+   "updated": "2026-12-03.3edfac",
    "name": "UY Scuti Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -38476,7 +38476,7 @@
   {
    "id": "VABK",
    "file": "VABK.json",
-   "updated": "2026-12-03.78d59e",
+   "updated": "2026-11-19.719480",
    "name": "Virginia National Bankshares Corporation",
    "subtitle": "Nasdaq"
   },
@@ -38553,7 +38553,7 @@
   {
    "id": "VBNK",
    "file": "VBNK.json",
-   "updated": "2026-12-02.159139",
+   "updated": "2026-12-03.175292",
    "name": "VersaBank",
    "subtitle": "Nasdaq"
   },
@@ -38784,7 +38784,7 @@
   {
    "id": "VHCP",
    "file": "VHCP.json",
-   "updated": "2026-12-02.ca91bc",
+   "updated": "2026-12-03.745110",
    "name": "Vine Hill Capital Investment Corp. II",
    "subtitle": "Nasdaq"
   },
@@ -38798,7 +38798,7 @@
   {
    "id": "VHUB",
    "file": "VHUB.json",
-   "updated": "2026-12-03.c62c47",
+   "updated": "2026-12-03.3f67d3",
    "name": "VenHub Global, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -38833,7 +38833,7 @@
   {
    "id": "VIDA",
    "file": "VIDA.json",
-   "updated": "2026-12-03.fe6a79",
+   "updated": "2026-12-03.e16510",
    "name": "VIDA Global Inc.",
    "subtitle": "NYSE American"
   },
@@ -38868,7 +38868,7 @@
   {
    "id": "VIP",
    "file": "VIP.json",
-   "updated": "2026-12-03.b5ca9b",
+   "updated": "2026-12-03.f61cf6",
    "name": "Vulcan Infrastructure and Power Inc.",
    "subtitle": "Nasdaq"
   },
@@ -38945,14 +38945,14 @@
   {
    "id": "VIVS",
    "file": "VIVS.json",
-   "updated": "2026-12-03.31efd5",
+   "updated": "2026-12-03.8c4bdf",
    "name": "VivoSim Labs, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "VJET",
    "file": "VJET.json",
-   "updated": "2026-12-03.e30119",
+   "updated": "2026-12-03.2eb1ad",
    "name": "Flyte Aviation, Inc.",
    "subtitle": "NYSE American"
   },
@@ -39001,7 +39001,7 @@
   {
    "id": "VLOS",
    "file": "VLOS.json",
-   "updated": "2026-12-02.53990c",
+   "updated": "2026-12-03.46be33",
    "name": "Velos Acquisition I Corp.",
    "subtitle": "Nasdaq"
   },
@@ -39127,7 +39127,7 @@
   {
    "id": "VNRX",
    "file": "VNRX.json",
-   "updated": "2026-12-03.9db80f",
+   "updated": "2026-12-03.c94d31",
    "name": "VolitionRX Limited",
    "subtitle": "NYSE American"
   },
@@ -39141,7 +39141,7 @@
   {
    "id": "VNTG",
    "file": "VNTG.json",
-   "updated": "2026-12-03.319729",
+   "updated": "2026-12-03.01ed2a",
    "name": "Vantage Corp",
    "subtitle": "NYSE American"
   },
@@ -39211,7 +39211,7 @@
   {
    "id": "VRAX",
    "file": "VRAX.json",
-   "updated": "2026-12-03.466de6",
+   "updated": "2026-12-03.d1ab11",
    "name": "Virax Biolabs Group Limited",
    "subtitle": "Nasdaq"
   },
@@ -39386,14 +39386,14 @@
   {
    "id": "VTGN",
    "file": "VTGN.json",
-   "updated": "2026-12-03.f517d6",
+   "updated": "2026-12-03.061889",
    "name": "Vistagen Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "VTIX",
    "file": "VTIX.json",
-   "updated": "2026-12-03.834d38",
+   "updated": "2026-12-03.4a9d7b",
    "name": "Virtuix Holdings Inc.",
    "subtitle": "Nasdaq"
   },
@@ -39463,7 +39463,7 @@
   {
    "id": "VVOS",
    "file": "VVOS.json",
-   "updated": "2026-12-03.7780b8",
+   "updated": "2026-12-03.0ae22b",
    "name": "Vivos Therapeutics, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -39491,7 +39491,7 @@
   {
    "id": "VWAV",
    "file": "VWAV.json",
-   "updated": "2026-12-03.8627fa",
+   "updated": "2026-12-03.cd953c",
    "name": "VisionWave Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -39659,7 +39659,7 @@
   {
    "id": "WBUY",
    "file": "WBUY.json",
-   "updated": "2026-12-03.fdfdc8",
+   "updated": "2026-12-03.16d05d",
    "name": "WEBUY GLOBAL LTD.",
    "subtitle": "Nasdaq"
   },
@@ -39778,7 +39778,7 @@
   {
    "id": "WENC",
    "file": "WENC.json",
-   "updated": "2026-12-02.67e1f7",
+   "updated": "2026-12-03.e7d907",
    "name": "West Enclave Merger Corp.",
    "subtitle": "NYSE"
   },
@@ -39813,7 +39813,7 @@
   {
    "id": "WETO",
    "file": "WETO.json",
-   "updated": "2026-12-03.1811b0",
+   "updated": "2026-12-03.b91c0a",
    "name": "Wetour Robotics Limited",
    "subtitle": "Nasdaq"
   },
@@ -39925,7 +39925,7 @@
   {
    "id": "WHLR",
    "file": "WHLR.json",
-   "updated": "2026-12-03.d83525",
+   "updated": "2026-12-03.2277e0",
    "name": "Wheeler Real Estate Investment Trust, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -40016,7 +40016,7 @@
   {
    "id": "WKSP",
    "file": "WKSP.json",
-   "updated": "2026-12-03.f1697f",
+   "updated": "2026-12-03.01f4d8",
    "name": "Worksport, Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -40338,7 +40338,7 @@
   {
    "id": "WSO-B",
    "file": "WSO-B.json",
-   "updated": "2026-12-02.9796b8",
+   "updated": "2026-12-03.fe7493",
    "name": "Watsco, Inc.",
    "subtitle": "NYSE"
   },
@@ -40387,7 +40387,7 @@
   {
    "id": "WTG",
    "file": "WTG.json",
-   "updated": "2026-12-02.8b0b05",
+   "updated": "2026-12-03.ba8bca",
    "name": "Wintergreen Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -40478,7 +40478,7 @@
   {
    "id": "WWR",
    "file": "WWR.json",
-   "updated": "2026-12-03.85a754",
+   "updated": "2026-12-03.506199",
    "name": "Westwater Resources, Inc.",
    "subtitle": "NYSE American"
   },
@@ -40492,7 +40492,7 @@
   {
    "id": "WXM",
    "file": "WXM.json",
-   "updated": "2026-12-03.b4f185",
+   "updated": "2026-12-03.2d8435",
    "name": "WF International Limited",
    "subtitle": "Nasdaq"
   },
@@ -40618,7 +40618,7 @@
   {
    "id": "XFLH",
    "file": "XFLH.json",
-   "updated": "2026-12-02.f240a4",
+   "updated": "2026-12-03.e01447",
    "name": "XFLH Capital Corporation",
    "subtitle": "NYSE"
   },
@@ -40653,7 +40653,7 @@
   {
    "id": "XHLD",
    "file": "XHLD.json",
-   "updated": "2026-12-03.572cff",
+   "updated": "2026-12-03.697ba0",
    "name": "TEN Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -40765,7 +40765,7 @@
   {
    "id": "XPL",
    "file": "XPL.json",
-   "updated": "2026-12-03.9ce4d9",
+   "updated": "2026-12-03.c66288",
    "name": "Solitario Resources Corp.",
    "subtitle": "NYSE American"
   },
@@ -40828,7 +40828,7 @@
   {
    "id": "XRX",
    "file": "XRX.json",
-   "updated": "2026-12-03.797a34",
+   "updated": "2026-12-03.ac6c7c",
    "name": "Xerox Holdings Corporation",
    "subtitle": "Nasdaq"
   },
@@ -40842,7 +40842,7 @@
   {
    "id": "XTER",
    "file": "XTER.json",
-   "updated": "2026-12-03.bba02c",
+   "updated": "2026-12-03.f914a5",
    "name": "Karman Line Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -40870,7 +40870,7 @@
   {
    "id": "XTNT",
    "file": "XTNT.json",
-   "updated": "2026-12-03.b1eff6",
+   "updated": "2026-12-03.76b1a9",
    "name": "Xtant Medical Holdings, Inc.",
    "subtitle": "NYSE American"
   },
@@ -40891,7 +40891,7 @@
   {
    "id": "XXII",
    "file": "XXII.json",
-   "updated": "2026-12-03.3333fc",
+   "updated": "2026-12-03.85ec56",
    "name": "22nd Century Group, Inc",
    "subtitle": "Nasdaq"
   },
@@ -40954,7 +40954,7 @@
   {
    "id": "YCBD",
    "file": "YCBD.json",
-   "updated": "2026-12-03.905b67",
+   "updated": "2026-12-03.81dcdf",
    "name": "cbdMD, Inc.",
    "subtitle": "NYSE American"
   },
@@ -40968,7 +40968,7 @@
   {
    "id": "YDDL",
    "file": "YDDL.json",
-   "updated": "2026-12-03.c4695a",
+   "updated": "2026-12-03.937ee7",
    "name": "One and One Green Technologies. INC",
    "subtitle": "Nasdaq"
   },
@@ -41024,14 +41024,14 @@
   {
    "id": "YHGJ",
    "file": "YHGJ.json",
-   "updated": "2026-12-03.f16279",
+   "updated": "2026-12-03.a91a4b",
    "name": "Yunhong Green CTI Ltd.",
    "subtitle": "Nasdaq"
   },
   {
    "id": "YHNA",
    "file": "YHNA.json",
-   "updated": "2026-12-02.596a05",
+   "updated": "2026-12-03.4a1f13",
    "name": "YHN Acquisition I Limited",
    "subtitle": "Nasdaq"
   },
@@ -41066,7 +41066,7 @@
   {
    "id": "YMAT",
    "file": "YMAT.json",
-   "updated": "2026-12-03.fa3b63",
+   "updated": "2026-12-03.fc6de7",
    "name": "J-Star Holding Co., Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -41122,7 +41122,7 @@
   {
    "id": "YRD",
    "file": "YRD.json",
-   "updated": "2026-12-03.8033d3",
+   "updated": "2026-12-03.d7ccb3",
    "name": "Yiren Digital Ltd. American Depositary Shares, each representing two",
    "subtitle": "NYSE"
   },
@@ -41157,7 +41157,7 @@
   {
    "id": "YTRA",
    "file": "YTRA.json",
-   "updated": "2026-12-03.c9cc1d",
+   "updated": "2026-12-03.2303e9",
    "name": "Yatra Online, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -41185,7 +41185,7 @@
   {
    "id": "YYAI",
    "file": "YYAI.json",
-   "updated": "2026-12-03.16b967",
+   "updated": "2026-12-03.495c2a",
    "name": "AiRWA Inc.",
    "subtitle": "Nasdaq"
   },
@@ -41199,7 +41199,7 @@
   {
    "id": "ZBAO",
    "file": "ZBAO.json",
-   "updated": "2026-12-03.fc51f5",
+   "updated": "2026-12-03.f4c3c6",
    "name": "Zhibao Technology Inc.",
    "subtitle": "Nasdaq"
   },
@@ -41255,7 +41255,7 @@
   {
    "id": "ZENA",
    "file": "ZENA.json",
-   "updated": "2026-12-03.035782",
+   "updated": "2026-12-03.66021b",
    "name": "ZenaTech, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -41353,7 +41353,7 @@
   {
    "id": "ZKP",
    "file": "ZKP.json",
-   "updated": "2026-12-03.f86be4",
+   "updated": "2026-12-03.156ff4",
    "name": "Lafayette Digital Acquisition Corp. I",
    "subtitle": "Nasdaq"
   },
@@ -41374,7 +41374,7 @@
   {
    "id": "ZNB",
    "file": "ZNB.json",
-   "updated": "2026-12-03.b2d6b9",
+   "updated": "2026-12-03.8f2f42",
    "name": "Zeta Network Group",
    "subtitle": "Nasdaq"
   },
@@ -41423,7 +41423,7 @@
   {
    "id": "ZTG",
    "file": "ZTG.json",
-   "updated": "2026-12-03.8f698a",
+   "updated": "2026-12-03.8d4f06",
    "name": "Zenta Group Company Limited",
    "subtitle": "Nasdaq"
   },
@@ -41465,7 +41465,7 @@
   {
    "id": "ZVIA",
    "file": "ZVIA.json",
-   "updated": "2026-12-03.84293a",
+   "updated": "2026-12-03.3af614",
    "name": "Zevia PBC",
    "subtitle": "NYSE"
   },
