@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "routes": [
   {
    "id": "TSLA",
@@ -32,14 +32,14 @@
   {
    "id": "BTC-USD",
    "file": "BTC-USD.json",
-   "updated": "2026-12-05.460965",
+   "updated": "2026-12-06.392fcc",
    "name": "Bitcoin",
    "subtitle": "BTC in USD"
   },
   {
    "id": "ETH-USD",
    "file": "ETH-USD.json",
-   "updated": "2026-12-05.cdec04",
+   "updated": "2026-12-06.f3bf20",
    "name": "Ethereum",
    "subtitle": "ETH in USD"
   },
@@ -81,7 +81,7 @@
   {
    "id": "DOGE-USD",
    "file": "DOGE-USD.json",
-   "updated": "2026-12-05.1a6eea",
+   "updated": "2026-12-06.3e672b",
    "name": "Dogecoin",
    "subtitle": "DOGE in USD"
   },
@@ -522,7 +522,7 @@
   {
    "id": "ACGC",
    "file": "ACGC.json",
-   "updated": "2026-12-04.a3af1c",
+   "updated": "2026-12-04.5faea1",
    "name": "ACP Holdings Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -7732,7 +7732,7 @@
   {
    "id": "CGCF",
    "file": "CGCF.json",
-   "updated": "2026-12-04.d95b0d",
+   "updated": "2026-12-04.eec6a5",
    "name": "Cartesian Growth Corporation IV",
    "subtitle": "Nasdaq"
   },
@@ -11680,7 +11680,7 @@
   {
    "id": "EAI",
    "file": "EAI.json",
-   "updated": "2026-12-04.1f3370",
+   "updated": "2026-12-04.75421a",
    "name": "Entergy Arkansas, LLC First Mortgage Bonds, 4.875% Series Due September 1, 2066",
    "subtitle": "NYSE"
   },
@@ -15768,7 +15768,7 @@
   {
    "id": "GGZ",
    "file": "GGZ.json",
-   "updated": "2026-12-04.21d0de",
+   "updated": "2026-12-04.44ff0c",
    "name": "Gabelli Global Small and Mid Cap Value Trust (The) Common Shares of Beneficial I",
    "subtitle": "NYSE"
   },
@@ -18400,7 +18400,7 @@
   {
    "id": "IACO",
    "file": "IACO.json",
-   "updated": "2026-12-04.75f51a",
+   "updated": "2026-12-04.0949e1",
    "name": "Idea Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -19254,7 +19254,7 @@
   {
    "id": "INM",
    "file": "INM.json",
-   "updated": "2026-11-04.ed392f",
+   "updated": "2026-12-04.4a5a28",
    "name": "InMed Pharmaceuticals Inc.",
    "subtitle": "Nasdaq"
   },
@@ -20353,7 +20353,7 @@
   {
    "id": "JMM",
    "file": "JMM.json",
-   "updated": "2026-12-04.188e9a",
+   "updated": "2026-12-04.702216",
    "name": "Nuveen Multi-Market Income Fund (MA)",
    "subtitle": "NYSE"
   },
@@ -24077,7 +24077,7 @@
   {
    "id": "MLPB",
    "file": "MLPB.json",
-   "updated": "2026-12-04.e72b84",
+   "updated": "2026-12-04.8ae7a1",
    "name": "ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",
    "subtitle": "NYSE Arca"
   },
@@ -25372,7 +25372,7 @@
   {
    "id": "NAZ",
    "file": "NAZ.json",
-   "updated": "2026-12-04.ceea61",
+   "updated": "2026-12-04.78e4e9",
    "name": "Nuveen Arizona Quality Municipal Income Fund",
    "subtitle": "NYSE"
   },
@@ -27311,7 +27311,7 @@
   {
    "id": "OCCI",
    "file": "OCCI.json",
-   "updated": "2026-12-04.49b2ca",
+   "updated": "2026-12-04.59e6d5",
    "name": "OFS Credit Company, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -29495,7 +29495,7 @@
   {
    "id": "PLBC",
    "file": "PLBC.json",
-   "updated": "2026-12-04.f7c09e",
+   "updated": "2026-12-04.6ae3b2",
    "name": "Plumas Bancorp",
    "subtitle": "Nasdaq"
   },
@@ -29789,7 +29789,7 @@
   {
    "id": "PNAQ",
    "file": "PNAQ.json",
-   "updated": "2026-12-04.1927c3",
+   "updated": "2026-12-04.ae6fc8",
    "name": "Pinnacle Acquisition Corporation",
    "subtitle": "NYSE"
   },
@@ -31000,7 +31000,7 @@
   {
    "id": "RACD",
    "file": "RACD.json",
-   "updated": "2026-12-04.3172c0",
+   "updated": "2026-12-04.1814aa",
    "name": "Research Alliance Corporation IV",
    "subtitle": "Nasdaq"
   },
@@ -31189,7 +31189,7 @@
   {
    "id": "RCG",
    "file": "RCG.json",
-   "updated": "2026-12-04.ea02f2",
+   "updated": "2026-12-04.67cba9",
    "name": "RENN Fund, Inc",
    "subtitle": "NYSE American"
   },
@@ -31308,7 +31308,7 @@
   {
    "id": "RDIB",
    "file": "RDIB.json",
-   "updated": "2026-12-03.f136bb",
+   "updated": "2026-12-04.c29338",
    "name": "Reading International Inc",
    "subtitle": "Nasdaq"
   },
@@ -32155,7 +32155,7 @@
   {
    "id": "ROKU",
    "file": "ROKU.json",
-   "updated": "2026-11-06.0d93f8",
+   "updated": "2026-11-06.0e66e5",
    "name": "Roku, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -33065,7 +33065,7 @@
   {
    "id": "SCNI",
    "file": "SCNI.json",
-   "updated": "2026-11-18.95ebb6",
+   "updated": "2026-12-04.56868d",
    "name": "Scinai Immunotherapeutics Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -34444,7 +34444,7 @@
   {
    "id": "SNTI",
    "file": "SNTI.json",
-   "updated": "2026-11-27.1cebb7",
+   "updated": "2026-12-04.45cf34",
    "name": "Senti Biosciences Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34598,7 +34598,7 @@
   {
    "id": "SOS",
    "file": "SOS.json",
-   "updated": "2026-11-18.cd9866",
+   "updated": "2026-12-04.faa6f1",
    "name": "SOS Limited",
    "subtitle": "NYSE"
   },
@@ -37825,7 +37825,7 @@
   {
    "id": "UBCP",
    "file": "UBCP.json",
-   "updated": "2026-12-04.6f2c4f",
+   "updated": "2026-12-04.6d1c5a",
    "name": "United Bancorp, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -40044,7 +40044,7 @@
   {
    "id": "WLCO",
    "file": "WLCO.json",
-   "updated": "2026-12-04.35e606",
+   "updated": "2026-12-04.e601b3",
    "name": "Wilco 63 Corporation",
    "subtitle": "Nasdaq"
   },
@@ -40695,7 +40695,7 @@
   {
    "id": "XLAB",
    "file": "XLAB.json",
-   "updated": "2026-12-04.69f1ce",
+   "updated": "2026-12-04.19c62d",
    "name": "Exascale Labs Holdings Inc.",
    "subtitle": "Nasdaq"
   },
