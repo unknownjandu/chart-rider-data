@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "routes": [
   {
    "id": "TSLA",
@@ -32,14 +32,14 @@
   {
    "id": "BTC-USD",
    "file": "BTC-USD.json",
-   "updated": "2026-12-13.e0f029",
+   "updated": "2026-12-14.69bd4b",
    "name": "Bitcoin",
    "subtitle": "BTC in USD"
   },
   {
    "id": "ETH-USD",
    "file": "ETH-USD.json",
-   "updated": "2026-12-13.c251a9",
+   "updated": "2026-12-14.90a664",
    "name": "Ethereum",
    "subtitle": "ETH in USD"
   },
@@ -81,7 +81,7 @@
   {
    "id": "DOGE-USD",
    "file": "DOGE-USD.json",
-   "updated": "2026-12-13.49875e",
+   "updated": "2026-12-14.e217a7",
    "name": "Dogecoin",
    "subtitle": "DOGE in USD"
   },
@@ -33065,7 +33065,7 @@
   {
    "id": "SCNI",
    "file": "SCNI.json",
-   "updated": "2026-11-18.60e569",
+   "updated": "2026-12-11.a0416b",
    "name": "Scinai Immunotherapeutics Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -34598,7 +34598,7 @@
   {
    "id": "SOS",
    "file": "SOS.json",
-   "updated": "2026-11-18.4b4d69",
+   "updated": "2026-12-11.687918",
    "name": "SOS Limited",
    "subtitle": "NYSE"
   },
