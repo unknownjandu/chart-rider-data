@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "routes": [
   {
    "id": "TSLA",
@@ -32,14 +32,14 @@
   {
    "id": "BTC-USD",
    "file": "BTC-USD.json",
-   "updated": "2026-12-25.36dbd7",
+   "updated": "2026-12-26.cf53fb",
    "name": "Bitcoin",
    "subtitle": "BTC in USD"
   },
   {
    "id": "ETH-USD",
    "file": "ETH-USD.json",
-   "updated": "2026-12-25.183f64",
+   "updated": "2026-12-26.0151aa",
    "name": "Ethereum",
    "subtitle": "ETH in USD"
   },
@@ -81,7 +81,7 @@
   {
    "id": "DOGE-USD",
    "file": "DOGE-USD.json",
-   "updated": "2026-12-25.666d7d",
+   "updated": "2026-12-26.862414",
    "name": "Dogecoin",
    "subtitle": "DOGE in USD"
   },
@@ -2342,7 +2342,7 @@
   {
    "id": "AMUB",
    "file": "AMUB.json",
-   "updated": "2026-12-24.11dc96",
+   "updated": "2026-12-24.d4d00a",
    "name": "ETRACS Alerian MLP Index ETN Series B due July 18, 2042",
    "subtitle": "NYSE Arca"
   },
@@ -5989,7 +5989,7 @@
   {
    "id": "BRKH",
    "file": "BRKH.json",
-   "updated": "2026-12-24.91a133",
+   "updated": "2026-12-24.65f0e5",
    "name": "Burtech Acquisition Corp II",
    "subtitle": "Nasdaq"
   },
@@ -7767,7 +7767,7 @@
   {
    "id": "CGO",
    "file": "CGO.json",
-   "updated": "2026-12-24.3c0208",
+   "updated": "2026-12-24.ed6dc5",
    "name": "Calamos Global Total Return Fund",
    "subtitle": "Nasdaq"
   },
@@ -13976,7 +13976,7 @@
   {
    "id": "FGII",
    "file": "FGII.json",
-   "updated": "2026-12-24.27612a",
+   "updated": "2026-12-24.a9b11c",
    "name": "FG Imperii Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -14487,7 +14487,7 @@
   {
    "id": "FNLC",
    "file": "FNLC.json",
-   "updated": "2026-12-24.9b5da5",
+   "updated": "2026-12-24.49232c",
    "name": "First Bancorp, Inc (ME)",
    "subtitle": "Nasdaq"
   },
@@ -16090,7 +16090,7 @@
   {
    "id": "GLQ",
    "file": "GLQ.json",
-   "updated": "2026-12-24.53e55e",
+   "updated": "2026-12-24.95d713",
    "name": "Clough Global Equity Fund Clough Global Equity Fund Common Shares of Beneficial ",
    "subtitle": "NYSE American"
   },
@@ -24077,7 +24077,7 @@
   {
    "id": "MLPB",
    "file": "MLPB.json",
-   "updated": "2026-12-24.4ecc8e",
+   "updated": "2026-12-24.56860d",
    "name": "ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",
    "subtitle": "NYSE Arca"
   },
@@ -24679,7 +24679,7 @@
   {
    "id": "MSD",
    "file": "MSD.json",
-   "updated": "2026-12-24.5be52b",
+   "updated": "2026-12-24.f6429b",
    "name": "Morgan Stanley Emerging Markets Debt Fund, Inc.",
    "subtitle": "NYSE"
   },
@@ -25106,7 +25106,7 @@
   {
    "id": "MXE",
    "file": "MXE.json",
-   "updated": "2026-12-24.f57c9a",
+   "updated": "2026-12-24.63cd3e",
    "name": "Mexico Equity and Income Fund, Inc. (The)",
    "subtitle": "NYSE"
   },
@@ -28284,7 +28284,7 @@
   {
    "id": "OVLY",
    "file": "OVLY.json",
-   "updated": "2026-12-24.bb14bb",
+   "updated": "2026-12-24.2e95fe",
    "name": "Oak Valley Bancorp (CA)",
    "subtitle": "Nasdaq"
   },
@@ -28375,7 +28375,7 @@
   {
    "id": "PAAC",
    "file": "PAAC.json",
-   "updated": "2026-12-24.2b2164",
+   "updated": "2026-12-24.39eadb",
    "name": "Proem Acquisition Corp I",
    "subtitle": "Nasdaq"
   },
@@ -28487,7 +28487,7 @@
   {
    "id": "PALO",
    "file": "PALO.json",
-   "updated": "2026-12-24.a34ff2",
+   "updated": "2026-12-24.bb003d",
    "name": "Paloma Acquisition Corp I",
    "subtitle": "Nasdaq"
   },
@@ -29257,7 +29257,7 @@
   {
    "id": "PGZ",
    "file": "PGZ.json",
-   "updated": "2026-12-24.8b9320",
+   "updated": "2026-12-24.6b4262",
    "name": "Principal Real Estate Income Fund Common Shares of Beneficial Interest",
    "subtitle": "NYSE"
   },
@@ -31000,7 +31000,7 @@
   {
    "id": "RACD",
    "file": "RACD.json",
-   "updated": "2026-12-24.0a8c71",
+   "updated": "2026-12-24.7bc8a1",
    "name": "Research Alliance Corporation IV",
    "subtitle": "Nasdaq"
   },
@@ -31308,7 +31308,7 @@
   {
    "id": "RDIB",
    "file": "RDIB.json",
-   "updated": "2026-12-23.310a4a",
+   "updated": "2026-12-24.4b2b28",
    "name": "Reading International Inc",
    "subtitle": "Nasdaq"
   },
@@ -34591,7 +34591,7 @@
   {
    "id": "SORN",
    "file": "SORN.json",
-   "updated": "2026-12-24.4c5613",
+   "updated": "2026-12-24.2e0072",
    "name": "Soren Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -38770,7 +38770,7 @@
   {
    "id": "VGI",
    "file": "VGI.json",
-   "updated": "2026-12-24.226516",
+   "updated": "2026-12-24.b0db96",
    "name": "Virtus Global Multi-Sector Income Fund Common Shares of Beneficial Interest",
    "subtitle": "NYSE"
   },
