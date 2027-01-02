@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "routes": [
   {
    "id": "TSLA",
@@ -32,14 +32,14 @@
   {
    "id": "BTC-USD",
    "file": "BTC-USD.json",
-   "updated": "2027-01-01.61d5e6",
+   "updated": "2027-01-02.0ca829",
    "name": "Bitcoin",
    "subtitle": "BTC in USD"
   },
   {
    "id": "ETH-USD",
    "file": "ETH-USD.json",
-   "updated": "2027-01-01.ca12bb",
+   "updated": "2027-01-02.c3b7b4",
    "name": "Ethereum",
    "subtitle": "ETH in USD"
   },
@@ -81,7 +81,7 @@
   {
    "id": "DOGE-USD",
    "file": "DOGE-USD.json",
-   "updated": "2027-01-01.a029ab",
+   "updated": "2027-01-02.dd5e69",
    "name": "Dogecoin",
    "subtitle": "DOGE in USD"
   },
@@ -2342,7 +2342,7 @@
   {
    "id": "AMUB",
    "file": "AMUB.json",
-   "updated": "2026-12-31.e13324",
+   "updated": "2026-12-31.a743e2",
    "name": "ETRACS Alerian MLP Index ETN Series B due July 18, 2042",
    "subtitle": "NYSE Arca"
   },
@@ -4211,7 +4211,7 @@
   {
    "id": "BANX",
    "file": "BANX.json",
-   "updated": "2026-12-31.66257e",
+   "updated": "2026-12-31.2d3fa6",
    "name": "ArrowMark Financial Corp.",
    "subtitle": "Nasdaq"
   },
@@ -5065,7 +5065,7 @@
   {
    "id": "BHV",
    "file": "BHV.json",
-   "updated": "2026-12-31.c80e49",
+   "updated": "2026-12-31.945320",
    "name": "BlackRock Virginia Municipal Bond Trust",
    "subtitle": "NYSE"
   },
@@ -7732,7 +7732,7 @@
   {
    "id": "CGCF",
    "file": "CGCF.json",
-   "updated": "2026-12-31.9644ca",
+   "updated": "2026-12-31.f527de",
    "name": "Cartesian Growth Corporation IV",
    "subtitle": "Nasdaq"
   },
@@ -7767,7 +7767,7 @@
   {
    "id": "CGO",
    "file": "CGO.json",
-   "updated": "2026-12-31.0dcc24",
+   "updated": "2026-12-31.cd6efd",
    "name": "Calamos Global Total Return Fund",
    "subtitle": "Nasdaq"
   },
@@ -13976,7 +13976,7 @@
   {
    "id": "FGII",
    "file": "FGII.json",
-   "updated": "2026-12-31.4db3e2",
+   "updated": "2026-12-31.d391ed",
    "name": "FG Imperii Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -16111,7 +16111,7 @@
   {
    "id": "GLU",
    "file": "GLU.json",
-   "updated": "2026-12-31.eb5912",
+   "updated": "2026-12-31.9bdefd",
    "name": "Gabelli Global Utility Common Shares of Beneficial Ownership",
    "subtitle": "NYSE American"
   },
@@ -16125,7 +16125,7 @@
   {
    "id": "GLV",
    "file": "GLV.json",
-   "updated": "2026-12-31.2cdd9a",
+   "updated": "2026-12-31.d8214f",
    "name": "Clough Global Dividend and Income Fund Common Shares of beneficial interest",
    "subtitle": "NYSE American"
   },
@@ -18414,7 +18414,7 @@
   {
    "id": "IAF",
    "file": "IAF.json",
-   "updated": "2026-12-31.c94c05",
+   "updated": "2026-12-31.fa9a16",
    "name": "abrdn Australia Equity Fund, Inc.",
    "subtitle": "NYSE American"
   },
@@ -19254,7 +19254,7 @@
   {
    "id": "INM",
    "file": "INM.json",
-   "updated": "2026-12-30.e9ddf8",
+   "updated": "2026-12-31.c6ef30",
    "name": "InMed Pharmaceuticals Inc.",
    "subtitle": "Nasdaq"
   },
@@ -19702,7 +19702,7 @@
   {
    "id": "IRHO",
    "file": "IRHO.json",
-   "updated": "2026-12-31.d6b535",
+   "updated": "2026-12-31.2bea74",
    "name": "Iron Horse Acquisitions II Corp.",
    "subtitle": "Nasdaq"
   },
@@ -24077,7 +24077,7 @@
   {
    "id": "MLPB",
    "file": "MLPB.json",
-   "updated": "2026-12-31.be0f00",
+   "updated": "2026-12-31.6b3ccb",
    "name": "ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",
    "subtitle": "NYSE Arca"
   },
@@ -24798,7 +24798,7 @@
   {
    "id": "MTAL",
    "file": "MTAL.json",
-   "updated": "2026-12-31.d6b218",
+   "updated": "2026-12-31.971110",
    "name": "Metals Acquisition Corp. II",
    "subtitle": "NYSE"
   },
@@ -27717,7 +27717,7 @@
   {
    "id": "OMH",
    "file": "OMH.json",
-   "updated": "2026-12-07.0ab1e7",
+   "updated": "2026-12-31.3962b2",
    "name": "Ohmyhome Limited",
    "subtitle": "Nasdaq"
   },
@@ -28606,7 +28606,7 @@
   {
    "id": "PAXG",
    "file": "PAXG.json",
-   "updated": "2026-12-31.b548c2",
+   "updated": "2026-12-31.aa7e5a",
    "name": "Pine Tree Acquisition Corp.",
    "subtitle": "Nasdaq"
   },
@@ -31000,7 +31000,7 @@
   {
    "id": "RACD",
    "file": "RACD.json",
-   "updated": "2026-12-31.8c9b20",
+   "updated": "2026-12-31.79933d",
    "name": "Research Alliance Corporation IV",
    "subtitle": "Nasdaq"
   },
@@ -32323,7 +32323,7 @@
   {
    "id": "RSF",
    "file": "RSF.json",
-   "updated": "2026-12-31.baccfb",
+   "updated": "2026-12-31.6651d1",
    "name": "RiverNorth Capital and Income Fund",
    "subtitle": "NYSE"
   },
@@ -33065,7 +33065,7 @@
   {
    "id": "SCNI",
    "file": "SCNI.json",
-   "updated": "2026-12-30.b2d6d1",
+   "updated": "2026-12-31.cf73b0",
    "name": "Scinai Immunotherapeutics Ltd.",
    "subtitle": "Nasdaq"
   },
@@ -34444,7 +34444,7 @@
   {
    "id": "SNTI",
    "file": "SNTI.json",
-   "updated": "2026-12-30.8fd01e",
+   "updated": "2026-12-31.1b3260",
    "name": "Senti Biosciences Holdings, Inc.",
    "subtitle": "Nasdaq"
   },
@@ -34598,7 +34598,7 @@
   {
    "id": "SOS",
    "file": "SOS.json",
-   "updated": "2026-12-30.74d68d",
+   "updated": "2026-12-31.3b18b7",
    "name": "SOS Limited",
    "subtitle": "NYSE"
   },
@@ -40100,7 +40100,7 @@
   {
    "id": "WLYB",
    "file": "WLYB.json",
-   "updated": "2026-12-30.1e4682",
+   "updated": "2026-12-31.870ac9",
    "name": "John Wiley & Sons, Inc.",
    "subtitle": "NYSE"
   },
@@ -40856,7 +40856,7 @@
   {
    "id": "XSLL",
    "file": "XSLL.json",
-   "updated": "2026-12-31.47877d",
+   "updated": "2026-12-31.66fa40",
    "name": "Xsolla SPAC 1",
    "subtitle": "Nasdaq"
   },
@@ -41031,7 +41031,7 @@
   {
    "id": "YFOR",
    "file": "YFOR.json",
-   "updated": "2026-12-30.3c5b65",
+   "updated": "2026-12-31.f8f712",
    "name": "YYForce Inc.",
    "subtitle": "Nasdaq"
   },
